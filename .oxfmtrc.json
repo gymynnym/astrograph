@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "semi": false,
+  "sortImports": {
+    "newlinesBetween": false,
+    "partitionByNewline": true
+  },
+  "sortPackageJson": false,
+  "ignorePatterns": ["**/dist/", "**/.tanstack/", "src/routeTree.gen.ts", "package-lock.json"],
+  "overrides": [
+    {
+      "files": ["**/*.{css,yml,yaml}"],
+      "options": {
+        "singleQuote": false
+      }
+    }
+  ]
+}
