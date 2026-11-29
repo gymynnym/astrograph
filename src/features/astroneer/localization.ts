@@ -1,4 +1,3 @@
-import { readPreference, savePreference } from '@/lib/preferences'
 import type { Catalog, Item } from './catalog'
 import names from './data/names.json'
 
@@ -15,24 +14,8 @@ export const languageOrder = ['en', 'ja', 'ko', 'zh-CN'] as const
 const nameIndex = { ko: 0, ja: 1, 'zh-CN': 2 } as const
 const localizedNames: Record<string, string[] | undefined> = names
 
-function isLocale(value: string): value is Locale {
+export function isLocale(value: string): value is Locale {
   return Object.hasOwn(languages, value)
-}
-
-export function initialLocale(): Locale {
-  const saved = readPreference('language')
-  if (saved && isLocale(saved)) return saved
-  for (const language of navigator.languages) {
-    const base = language.split('-')[0].toLowerCase()
-    if (base === 'zh') return 'zh-CN'
-    if (isLocale(base)) return base
-  }
-  return 'en'
-}
-
-export function applyLocale(locale: Locale) {
-  document.documentElement.lang = locale
-  savePreference('language', locale)
 }
 
 export function itemName(catalog: Catalog, id: string, locale: Locale): string {
@@ -127,8 +110,6 @@ const messages = {
   retry: ['Retry', '再試行', '다시 시도', '重试'],
   method: ['Acquisition method', '入手方法', '획득 방법', '获取方式'],
   materials: ['Inputs per batch', '1回分の材料', '회당 투입 재료', '每次投入材料'],
-  gasUnit: ['unit', '単位', '단위', '单位'],
-  gasUnits: ['units', '単位', '단위', '单位'],
   yields: ['Output', '生産数', '생산량', '产量'],
   breakdownRecipe: [
     'Craftable during Breakdown.',

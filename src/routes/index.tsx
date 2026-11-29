@@ -1,29 +1,26 @@
-import { createFileRoute } from '@tanstack/react-router'
-import { Atlas } from '@/features/astroneer/atlas'
+import { createFileRoute, redirect } from '@tanstack/react-router'
+import { createIsomorphicFn } from '@tanstack/react-start'
+import { getCookie, getRequestHeader } from '@tanstack/react-start/server'
+import { canonicalItemId } from '@/features/astroneer/catalog'
+import { localeCookie, preferredLocale } from '@/features/astroneer/locale-preference'
+import { readPreference } from '@/lib/preferences'
+
+const entryLocale = createIsomorphicFn()
+  .server(() => preferredLocale(getCookie(localeCookie), getRequestHeader('accept-language') ?? ''))
+  .client(() =>
+    preferredLocale(readPreference('language') ?? undefined, navigator.languages.join(',')),
+  )
 
 export const Route = createFileRoute('/')({
-  validateSearch: (search): { item?: string; view?: '3d' | 'appearance' } => ({
-    item: typeof search.item === 'string' ? search.item : undefined,
-    view: search.view === '3d' || search.view === 'appearance' ? search.view : undefined,
-  }),
-  component: AtlasRoute,
+  beforeLoad: ({ location }) => {
+    const query = new URLSearchParams(location.searchStr)
+    const view = query.get('view')
+    throw redirect({
+      to: '/$locale/items/$itemId',
+      params: { locale: entryLocale(), itemId: canonicalItemId(query.get('item') || 'steel') },
+      search: { view: view === '3d' || view === 'appearance' ? view : undefined },
+      statusCode: 302,
+      headers: { 'Cache-Control': 'private, no-store', Vary: 'Accept-Language, Cookie' },
+    })
+  },
 })
-
-function AtlasRoute() {
-  const { item, view } = Route.useSearch()
-  const navigate = Route.useNavigate()
-  return (
-    <Atlas
-      itemId={item}
-      showTargetModel={Boolean(view)}
-      onTargetModelClose={() => {
-        void navigate({ search: (previous) => ({ ...previous, view: undefined }), replace: true })
-      }}
-      onTargetChange={(id) => {
-        if (id !== item) {
-          void navigate({ search: (previous) => ({ ...previous, item: id, view: undefined }) })
-        }
-      }}
-    />
-  )
-}

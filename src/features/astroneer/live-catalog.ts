@@ -46,7 +46,7 @@ async function readList<T>(endpoint: string, signal: AbortSignal) {
   return items
 }
 
-async function loadCatalog(): Promise<Catalog> {
+export async function loadCatalog(): Promise<Catalog> {
   const signal = AbortSignal.timeout(8_000)
   const [items, recipes] = await Promise.all([
     readList<ApiItem>('items', signal),

@@ -20,6 +20,12 @@ pnpm dev
 
 자원 노드를 클릭하면 획득 정보가 열립니다. 외형을 추가하려면 `src/features/astroneer/data/models/<item-id>.stl`에 STL을 넣거나 `src/features/astroneer/data/resource-appearances/<item-id>.webp`에 이미지를 넣으면 됩니다. 등록한 STL은 드래그로 회전할 수 있습니다.
 
+아이템마다 언어별 고유 주소가 있습니다. 예를 들어 `/ko/items/steel`은 강철의 재료와 설비를 표시합니다.
+
+## 배포
+
+Cloudflare Workers에서 빌드 명령은 `pnpm build`, 배포 명령은 `pnpm exec wrangler deploy`입니다. 빌드가 생성한 Worker가 아이템 HTML을 렌더링하며 브라우저에서 그래프를 활성화합니다. 로컬에서는 빌드 후 `pnpm preview`로 확인합니다. 검색엔진에 제출할 사이트맵 경로는 `/sitemap.xml`입니다.
+
 ## 데이터 출처
 
 앱은 [CraftGenie REST API](https://craftgenie.io/developers)에서 Astroneer 카탈로그를 읽습니다. 연결할 수 없으면 번들에 포함한 카탈로그를 사용합니다. 일부 채집·교환 경로는 [Astroneer Wiki](https://astroneer.wiki.gg/wiki/Resources)를 참고했습니다.

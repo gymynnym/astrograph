@@ -36,15 +36,8 @@ export function formatRecipeInputs(
   locale: Locale,
   format: Intl.NumberFormat,
 ) {
-  const t = strings(locale)
-  return Array.from(inputs, ([id, count]) => {
-    const name = itemName(catalog, id, locale)
-    const quantity = format.format(count)
-    const atmospheric = catalog.recipesByOutput
-      .get(id)
-      ?.some(({ stations }) => stations.includes('atmospheric-condenser'))
-    return atmospheric
-      ? `${name} ${quantity} ${t(count === 1 ? 'gasUnit' : 'gasUnits')}`
-      : `${name} ×${quantity}`
-  }).join(' + ')
+  return Array.from(
+    inputs,
+    ([id, count]) => `${itemName(catalog, id, locale)} ×${format.format(count)}`,
+  ).join(' + ')
 }
