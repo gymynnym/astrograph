@@ -1,0 +1,2182 @@
+{
+  "items": [
+    { "id": "alignment-mod", "name": "Alignment Mod", "raw": false },
+    { "id": "alpha-storm-data", "name": "Alpha Storm Data", "raw": true },
+    { "id": "aluminum", "name": "Aluminum", "raw": false },
+    { "id": "aluminum-alloy", "name": "Aluminum Alloy", "raw": false },
+    { "id": "ammonium", "name": "Ammonium", "raw": true },
+    { "id": "argon", "name": "Argon", "raw": true },
+    { "id": "astronium", "name": "Astronium", "raw": true },
+    { "id": "atmospheric-condenser", "name": "Atmospheric Condenser", "raw": false },
+    { "id": "attapetrol", "name": "Attapetrol", "raw": false },
+    { "id": "auto-arm", "name": "Auto Arm", "raw": false },
+    { "id": "auto-extractor", "name": "Auto Extractor", "raw": false },
+    { "id": "backpack-printer", "name": "Backpack Printer", "raw": false },
+    { "id": "battery-sensor", "name": "Battery Sensor", "raw": false },
+    { "id": "beacon", "name": "Beacon", "raw": false },
+    { "id": "boost-mod", "name": "Boost Mod", "raw": false },
+    { "id": "buggy", "name": "Buggy", "raw": false },
+    { "id": "button-repeater", "name": "Button Repeater", "raw": false },
+    { "id": "carbon", "name": "Carbon", "raw": false },
+    { "id": "cauldrangea", "name": "Cauldrangea", "raw": false },
+    { "id": "ceramic", "name": "Ceramic", "raw": false },
+    { "id": "chemistry-lab", "name": "Chemistry Lab", "raw": false },
+    { "id": "clay", "name": "Clay", "raw": true },
+    { "id": "compound", "name": "Compound", "raw": true },
+    { "id": "copper", "name": "Copper", "raw": false },
+    { "id": "cosmic-automaton", "name": "Cosmic Automaton", "raw": true },
+    { "id": "cosmic-squash", "name": "Cosmic Squash", "raw": true },
+    { "id": "count-repeater", "name": "Count Repeater", "raw": false },
+    { "id": "crane", "name": "Crane", "raw": false },
+    { "id": "delay-repeater", "name": "Delay Repeater", "raw": false },
+    { "id": "diamond", "name": "Diamond", "raw": false },
+    { "id": "drill-mod-1", "name": "Drill Mod 1", "raw": false },
+    { "id": "drill-mod-2", "name": "Drill Mod 2", "raw": false },
+    { "id": "drill-mod-3", "name": "Drill Mod 3", "raw": false },
+    { "id": "drill-strength-1", "name": "Drill Strength 1", "raw": false },
+    { "id": "drill-strength-2", "name": "Drill Strength 2", "raw": false },
+    { "id": "drill-strength-3", "name": "Drill Strength 3", "raw": false },
+    { "id": "dynamite", "name": "Dynamite", "raw": false },
+    { "id": "exo-chip", "name": "EXO Chip", "raw": true },
+    { "id": "exo-request-platform", "name": "EXO Request Platform", "raw": false },
+    { "id": "explosive-powder", "name": "Explosive Powder", "raw": false },
+    { "id": "extra-large-curved-platform", "name": "Extra Large Curved Platform", "raw": false },
+    { "id": "extra-large-platform-a", "name": "Extra Large Platform A", "raw": false },
+    { "id": "extra-large-platform-b", "name": "Extra Large Platform B", "raw": false },
+    { "id": "extra-large-platform-c", "name": "Extra Large Platform C", "raw": false },
+    {
+      "id": "extra-large-resource-canister",
+      "name": "Extra Large Resource Canister",
+      "raw": false
+    },
+    { "id": "extra-large-shredder", "name": "Extra Large Shredder", "raw": false },
+    { "id": "extra-large-storage", "name": "Extra Large Storage", "raw": false },
+    { "id": "fault-finder", "name": "Fault Finder", "raw": false },
+    { "id": "field-shelter", "name": "Field Shelter", "raw": false },
+    { "id": "figurine-platform", "name": "Figurine Platform", "raw": false },
+    { "id": "fireworks", "name": "Fireworks", "raw": false },
+    { "id": "floodlight", "name": "Floodlight", "raw": false },
+    { "id": "glass", "name": "Glass", "raw": false },
+    { "id": "glitch-shelter", "name": "Glitch Shelter", "raw": false },
+    { "id": "glowsticks", "name": "Glowsticks", "raw": false },
+    { "id": "graphene", "name": "Graphene", "raw": false },
+    { "id": "graphite", "name": "Graphite", "raw": true },
+    { "id": "helium", "name": "Helium", "raw": true },
+    { "id": "hematite", "name": "Hematite", "raw": true },
+    { "id": "holographic-figurine", "name": "Holographic Figurine", "raw": false },
+    { "id": "hoverboard", "name": "Hoverboard", "raw": false },
+    { "id": "hydrazine", "name": "Hydrazine", "raw": false },
+    { "id": "hydrazine-jet-pack", "name": "Hydrazine Jet Pack", "raw": false },
+    { "id": "hydrazine-thruster", "name": "Hydrazine Thruster", "raw": false },
+    { "id": "hydrogen", "name": "Hydrogen", "raw": true },
+    { "id": "inhibitor-mod", "name": "Inhibitor Mod", "raw": false },
+    { "id": "iron", "name": "Iron", "raw": false },
+    { "id": "landing-pad", "name": "Landing Pad", "raw": false },
+    { "id": "large-active-storage", "name": "Large Active Storage", "raw": false },
+    { "id": "large-battery", "name": "Large Battery", "raw": false },
+    { "id": "large-curved-platform", "name": "Large Curved Platform", "raw": false },
+    { "id": "large-extended-platform", "name": "Large Extended Platform", "raw": false },
+    { "id": "large-fluid-soil-canister", "name": "Large Fluid & Soil Canister", "raw": false },
+    { "id": "large-fog-horn", "name": "Large Fog Horn", "raw": false },
+    { "id": "large-gas-canister", "name": "Large Gas Canister", "raw": false },
+    { "id": "large-platform-a", "name": "Large Platform A", "raw": false },
+    { "id": "large-platform-b", "name": "Large Platform B", "raw": false },
+    { "id": "large-platform-c", "name": "Large Platform C", "raw": false },
+    { "id": "large-print-filter", "name": "Large Print Filter", "raw": false },
+    { "id": "large-printer", "name": "Large Printer", "raw": false },
+    { "id": "large-resource-canister", "name": "Large Resource Canister", "raw": false },
+    { "id": "large-rover", "name": "Large Rover", "raw": false },
+    { "id": "large-rover-seat", "name": "Large Rover Seat", "raw": false },
+    { "id": "large-rover-seat-b", "name": "Large Rover Seat B", "raw": false },
+    { "id": "large-sensor-hoop-a", "name": "Large Sensor Hoop A", "raw": false },
+    { "id": "large-sensor-hoop-b", "name": "Large Sensor Hoop B", "raw": false },
+    { "id": "large-sensor-ring", "name": "Large Sensor Ring", "raw": false },
+    { "id": "large-shredder", "name": "Large Shredder", "raw": false },
+    { "id": "large-shuttle", "name": "Large Shuttle", "raw": false },
+    { "id": "large-solar-panel", "name": "Large Solar Panel", "raw": false },
+    { "id": "large-stacked-platform", "name": "Large Stacked Platform", "raw": false },
+    { "id": "large-storage", "name": "Large Storage", "raw": false },
+    { "id": "large-storage-silo-a", "name": "Large Storage Silo A", "raw": false },
+    { "id": "large-storage-silo-b", "name": "Large Storage Silo B", "raw": false },
+    { "id": "large-t-platform", "name": "Large T-Platform", "raw": false },
+    { "id": "large-wind-turbine", "name": "Large Wind Turbine", "raw": false },
+    { "id": "laterite", "name": "Laterite", "raw": true },
+    { "id": "leek", "name": "Leek", "raw": true },
+    { "id": "leveling-block", "name": "Leveling Block", "raw": false },
+    { "id": "lithium", "name": "Lithium", "raw": true },
+    { "id": "malachite", "name": "Malachite", "raw": true },
+    { "id": "medium-battery", "name": "Medium Battery", "raw": false },
+    { "id": "medium-buggy-horn", "name": "Medium Buggy Horn", "raw": false },
+    { "id": "medium-fluid-soil-canister", "name": "Medium Fluid & Soil Canister", "raw": false },
+    { "id": "medium-gas-canister", "name": "Medium Gas Canister", "raw": false },
+    { "id": "medium-generator", "name": "Medium Generator", "raw": false },
+    { "id": "medium-platform-a", "name": "Medium Platform A", "raw": false },
+    { "id": "medium-platform-b", "name": "Medium Platform B", "raw": false },
+    { "id": "medium-platform-c", "name": "Medium Platform C", "raw": false },
+    { "id": "medium-print-filter", "name": "Medium Print Filter", "raw": false },
+    { "id": "medium-printer", "name": "Medium Printer", "raw": false },
+    { "id": "medium-resource-canister", "name": "Medium Resource Canister", "raw": false },
+    { "id": "medium-rover", "name": "Medium Rover", "raw": false },
+    { "id": "medium-sensor-arch", "name": "Medium Sensor Arch", "raw": false },
+    { "id": "medium-shredder", "name": "Medium Shredder", "raw": false },
+    { "id": "medium-shuttle", "name": "Medium Shuttle", "raw": false },
+    { "id": "medium-solar-panel", "name": "Medium Solar Panel", "raw": false },
+    { "id": "medium-stacked-platform", "name": "Medium Stacked Platform", "raw": false },
+    { "id": "medium-storage", "name": "Medium Storage", "raw": false },
+    { "id": "medium-storage-silo", "name": "Medium Storage Silo", "raw": false },
+    { "id": "medium-t-platform", "name": "Medium T-Platform", "raw": false },
+    { "id": "medium-wind-turbine", "name": "Medium Wind Turbine", "raw": false },
+    { "id": "methane", "name": "Methane", "raw": true },
+    {
+      "id": "mutant-elegant-spewflower-seed",
+      "name": "Mutant Elegant Spewflower Seed",
+      "raw": true
+    },
+    { "id": "mutant-spiny-attactus-seed", "name": "Mutant Spiny Attactus Seed", "raw": true },
+    { "id": "nanocarbon-alloy", "name": "Nanocarbon Alloy", "raw": false },
+    { "id": "narrow-mod", "name": "Narrow Mod", "raw": false },
+    { "id": "nitrogen", "name": "Nitrogen", "raw": true },
+    { "id": "noxomaton-002", "name": "Noxomaton 002", "raw": true },
+    { "id": "noxothane", "name": "Noxothane", "raw": false },
+    { "id": "omnugget", "name": "Omnugget", "raw": false },
+    { "id": "organic", "name": "Organic", "raw": true },
+    { "id": "oxygen-filters", "name": "Oxygen Filters", "raw": false },
+    { "id": "oxygen-tank", "name": "Oxygen Tank", "raw": false },
+    { "id": "oxygenator", "name": "Oxygenator", "raw": false },
+    { "id": "packager", "name": "Packager", "raw": false },
+    { "id": "paver", "name": "Paver", "raw": false },
+    { "id": "plastic", "name": "Plastic", "raw": false },
+    { "id": "portable-d-cipher", "name": "Portable D-Cipher", "raw": false },
+    { "id": "portable-oxygenator", "name": "Portable Oxygenator", "raw": false },
+    { "id": "portable-smelting-furnace", "name": "Portable Smelting Furnace", "raw": false },
+    { "id": "power", "name": "Power", "raw": false },
+    { "id": "power-cells", "name": "Power Cells", "raw": false },
+    { "id": "power-extenders", "name": "Power Extenders", "raw": false },
+    { "id": "power-sensor", "name": "Power Sensor", "raw": false },
+    { "id": "power-switch", "name": "Power Switch", "raw": false },
+    { "id": "probe-scanner", "name": "Probe Scanner", "raw": false },
+    { "id": "proximity-repeater", "name": "Proximity Repeater", "raw": false },
+    { "id": "pum-kn-shelter", "name": "PUM-KN Shelter", "raw": false },
+    { "id": "qt-rtg", "name": "QT-RTG", "raw": false },
+    { "id": "quartz", "name": "Quartz", "raw": true },
+    { "id": "rail-car", "name": "Rail Car", "raw": false },
+    { "id": "rail-engine", "name": "Rail Engine", "raw": false },
+    { "id": "rail-junction-bundle", "name": "Rail Junction Bundle", "raw": false },
+    { "id": "rail-post-bundle", "name": "Rail Post Bundle", "raw": false },
+    { "id": "rail-station", "name": "Rail Station", "raw": false },
+    { "id": "recreational-sphere", "name": "Recreational Sphere", "raw": false },
+    { "id": "research-chamber", "name": "Research Chamber", "raw": false },
+    { "id": "resin", "name": "Resin", "raw": true },
+    { "id": "resipound", "name": "Resipound", "raw": true },
+    { "id": "rover-seat", "name": "Rover Seat", "raw": false },
+    { "id": "rtg", "name": "RTG", "raw": false },
+    { "id": "rubber", "name": "Rubber", "raw": false },
+    { "id": "ruby", "name": "RUBY", "raw": false },
+    { "id": "soup", "name": "S.O.U.P.", "raw": false },
+    { "id": "scrap", "name": "Scrap", "raw": true },
+    { "id": "shelter", "name": "Shelter", "raw": false },
+    { "id": "silicone", "name": "Silicone", "raw": false },
+    { "id": "small-battery", "name": "Small Battery", "raw": false },
+    { "id": "small-camera", "name": "Small Camera", "raw": false },
+    { "id": "small-canister", "name": "Small Canister", "raw": false },
+    { "id": "small-generator", "name": "Small Generator", "raw": false },
+    { "id": "small-print-filter", "name": "Small Print Filter", "raw": false },
+    { "id": "small-printer", "name": "Small Printer", "raw": false },
+    { "id": "small-shuttle", "name": "Small Shuttle", "raw": false },
+    { "id": "small-solar", "name": "Small Solar", "raw": false },
+    { "id": "small-solar-panel", "name": "Small Solar Panel", "raw": false },
+    { "id": "small-trumpet-horn", "name": "Small Trumpet Horn", "raw": false },
+    { "id": "small-wind-turbine", "name": "Small Wind Turbine", "raw": false },
+    { "id": "smelting-furnace", "name": "Smelting Furnace", "raw": false },
+    { "id": "soil", "name": "Soil", "raw": true },
+    { "id": "soil-centrifuge", "name": "Soil Centrifuge", "raw": false },
+    { "id": "solar-array", "name": "Solar Array", "raw": false },
+    { "id": "solid-fuel-jump-jet", "name": "Solid-Fuel Jump Jet", "raw": false },
+    { "id": "solid-fuel-thruster", "name": "Solid-Fuel Thruster", "raw": false },
+    { "id": "sphalerite", "name": "Sphalerite", "raw": true },
+    { "id": "splitter", "name": "Splitter", "raw": false },
+    { "id": "squasholine", "name": "Squasholine", "raw": false },
+    { "id": "steel", "name": "Steel", "raw": false },
+    { "id": "storage-sensor", "name": "Storage Sensor", "raw": false },
+    { "id": "sturdysquash-sample", "name": "Sturdysquash Sample", "raw": true },
+    { "id": "sulfur", "name": "Sulfur", "raw": true },
+    { "id": "tall-platform", "name": "Tall Platform", "raw": false },
+    { "id": "tall-rail-post-bundle", "name": "Tall Rail Post Bundle", "raw": false },
+    { "id": "tall-storage", "name": "Tall Storage", "raw": false },
+    { "id": "tapper", "name": "Tapper", "raw": false },
+    { "id": "terrain-analyzer", "name": "Terrain Analyzer", "raw": false },
+    { "id": "tether", "name": "Tether", "raw": false },
+    { "id": "titanite", "name": "Titanite", "raw": true },
+    { "id": "titanium", "name": "Titanium", "raw": false },
+    { "id": "titanium-alloy", "name": "Titanium Alloy", "raw": false },
+    { "id": "tractor", "name": "Tractor", "raw": false },
+    { "id": "trade-platform", "name": "Trade Platform", "raw": false },
+    { "id": "trailer", "name": "Trailer", "raw": false },
+    { "id": "tungsten", "name": "Tungsten", "raw": false },
+    { "id": "tungsten-carbide", "name": "Tungsten Carbide", "raw": false },
+    { "id": "unknown-biofuel", "name": "Unknown Biofuel", "raw": false },
+    { "id": "vault-seeker", "name": "Vault Seeker", "raw": false },
+    { "id": "vtol", "name": "VTOL", "raw": false },
+    { "id": "wide-mod", "name": "Wide Mod", "raw": false },
+    { "id": "winch", "name": "Winch", "raw": false },
+    { "id": "wolframite", "name": "Wolframite", "raw": true },
+    { "id": "worklight", "name": "Worklight", "raw": false },
+    { "id": "wrecked-solar-array", "name": "Wrecked Solar Array", "raw": false },
+    { "id": "xl-extended-platform", "name": "XL Extended Platform", "raw": false },
+    { "id": "xl-sensor-arch", "name": "XL Sensor Arch", "raw": false },
+    { "id": "xl-sensor-canopy", "name": "XL Sensor Canopy", "raw": false },
+    { "id": "xl-sensor-hoop-a", "name": "XL Sensor Hoop A", "raw": false },
+    { "id": "xl-sensor-hoop-b", "name": "XL Sensor Hoop B", "raw": false },
+    { "id": "xl-wind-turbine", "name": "XL Wind Turbine", "raw": false },
+    { "id": "zinc", "name": "Zinc", "raw": false }
+  ],
+  "recipes": [
+    {
+      "id": "alignment-mod",
+      "name": "Alignment Mod",
+      "alternate": false,
+      "outputs": [{ "item": "alignment-mod", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "aluminum",
+      "name": "Aluminum",
+      "alternate": false,
+      "outputs": [{ "item": "aluminum", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["laterite"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "aluminum-alloy",
+      "name": "Aluminum Alloy",
+      "alternate": false,
+      "outputs": [{ "item": "aluminum-alloy", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["copper"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "atmospheric-condenser",
+      "name": "Atmospheric Condenser",
+      "alternate": false,
+      "outputs": [{ "item": "atmospheric-condenser", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["iron"] },
+        { "quantity": 1, "options": ["plastic"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "attapetrol",
+      "name": "Attapetrol",
+      "alternate": false,
+      "outputs": [{ "item": "attapetrol", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["mutant-spiny-attactus-seed"] },
+        { "quantity": 1, "options": ["sturdysquash-sample"] }
+      ],
+      "stations": ["cauldrangea"]
+    },
+    {
+      "id": "auto-arm",
+      "name": "Auto Arm",
+      "alternate": false,
+      "outputs": [{ "item": "auto-arm", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["graphite"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "auto-extractor",
+      "name": "Auto Extractor",
+      "alternate": false,
+      "outputs": [{ "item": "auto-extractor", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["rubber"] },
+        { "quantity": 1, "options": ["steel"] },
+        { "quantity": 1, "options": ["tungsten-carbide"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "battery-sensor",
+      "name": "Battery Sensor",
+      "alternate": false,
+      "outputs": [{ "item": "battery-sensor", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["graphite"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "beacon",
+      "name": "Beacon",
+      "alternate": false,
+      "outputs": [{ "item": "beacon", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["quartz"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "boost-mod",
+      "name": "Boost Mod",
+      "alternate": false,
+      "outputs": [{ "item": "boost-mod", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "buggy",
+      "name": "Buggy",
+      "alternate": false,
+      "outputs": [{ "item": "buggy", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["compound"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "button-repeater",
+      "name": "Button Repeater",
+      "alternate": false,
+      "outputs": [{ "item": "button-repeater", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "alternate": false,
+      "outputs": [{ "item": "carbon", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["organic"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "centrifuge-soil",
+      "name": "Centrifuge Soil",
+      "alternate": false,
+      "outputs": [
+        { "item": "compound", "quantity": 8 },
+        { "item": "resin", "quantity": 8 },
+        { "item": "organic", "quantity": 8 },
+        { "item": "clay", "quantity": 6 },
+        { "item": "quartz", "quantity": 4 },
+        { "item": "graphite", "quantity": 2 },
+        { "item": "ammonium", "quantity": 1 }
+      ],
+      "ingredients": [{ "quantity": 2, "options": ["soil"] }],
+      "stations": ["soil-centrifuge"]
+    },
+    {
+      "id": "ceramic",
+      "name": "Ceramic",
+      "alternate": false,
+      "outputs": [{ "item": "ceramic", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["clay"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "chemistry-lab",
+      "name": "Chemistry Lab",
+      "alternate": false,
+      "outputs": [{ "item": "chemistry-lab", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["ceramic"] },
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["tungsten"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "condense-argon",
+      "name": "Condense Argon",
+      "alternate": false,
+      "outputs": [{ "item": "argon", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["atmospheric-condenser"]
+    },
+    {
+      "id": "condense-helium",
+      "name": "Condense Helium",
+      "alternate": false,
+      "outputs": [{ "item": "helium", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["atmospheric-condenser"]
+    },
+    {
+      "id": "condense-hydrogen",
+      "name": "Condense Hydrogen",
+      "alternate": false,
+      "outputs": [{ "item": "hydrogen", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["atmospheric-condenser"]
+    },
+    {
+      "id": "condense-methane",
+      "name": "Condense Methane",
+      "alternate": false,
+      "outputs": [{ "item": "methane", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["atmospheric-condenser"]
+    },
+    {
+      "id": "condense-nitrogen",
+      "name": "Condense Nitrogen",
+      "alternate": false,
+      "outputs": [{ "item": "nitrogen", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["atmospheric-condenser"]
+    },
+    {
+      "id": "condense-sulfur",
+      "name": "Condense Sulfur",
+      "alternate": false,
+      "outputs": [{ "item": "sulfur", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["atmospheric-condenser"]
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "alternate": false,
+      "outputs": [{ "item": "copper", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["malachite"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "count-repeater",
+      "name": "Count Repeater",
+      "alternate": false,
+      "outputs": [{ "item": "count-repeater", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "crane",
+      "name": "Crane",
+      "alternate": false,
+      "outputs": [{ "item": "crane", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["silicone"] },
+        { "quantity": 1, "options": ["steel"] },
+        { "quantity": 1, "options": ["titanium"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "delay-repeater",
+      "name": "Delay Repeater",
+      "alternate": false,
+      "outputs": [{ "item": "delay-repeater", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "alternate": false,
+      "outputs": [{ "item": "diamond", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["graphene"] }],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "drill-mod-1",
+      "name": "Drill Mod 1",
+      "alternate": false,
+      "outputs": [{ "item": "drill-mod-1", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["ceramic"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "drill-mod-2",
+      "name": "Drill Mod 2",
+      "alternate": false,
+      "outputs": [{ "item": "drill-mod-2", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["tungsten-carbide"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "drill-mod-3",
+      "name": "Drill Mod 3",
+      "alternate": false,
+      "outputs": [{ "item": "drill-mod-3", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["diamond"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "drill-strength-1",
+      "name": "Drill Strength 1",
+      "alternate": false,
+      "outputs": [{ "item": "drill-strength-1", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["ceramic"] },
+        { "quantity": 1, "options": ["tungsten-carbide"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "drill-strength-2",
+      "name": "Drill Strength 2",
+      "alternate": false,
+      "outputs": [{ "item": "drill-strength-2", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["titanium-alloy"] },
+        { "quantity": 1, "options": ["tungsten-carbide"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "drill-strength-3",
+      "name": "Drill Strength 3",
+      "alternate": false,
+      "outputs": [{ "item": "drill-strength-3", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["diamond"] },
+        { "quantity": 1, "options": ["titanium-alloy"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "dynamite",
+      "name": "Dynamite",
+      "alternate": false,
+      "outputs": [{ "item": "dynamite", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["explosive-powder"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "exo-request-platform",
+      "name": "EXO Request Platform",
+      "alternate": false,
+      "outputs": [{ "item": "exo-request-platform", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["compound"] },
+        { "quantity": 2, "options": ["resin"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "explosive-powder",
+      "name": "Explosive Powder",
+      "alternate": false,
+      "outputs": [{ "item": "explosive-powder", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["carbon"] },
+        { "quantity": 1, "options": ["sulfur"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "extra-large-curved-platform",
+      "name": "Extra Large Curved Platform",
+      "alternate": false,
+      "outputs": [{ "item": "extra-large-curved-platform", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["ceramic"] },
+        { "quantity": 2, "options": ["compound"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "extra-large-platform-a",
+      "name": "Extra Large Platform A",
+      "alternate": false,
+      "outputs": [{ "item": "extra-large-platform-a", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["ceramic"] },
+        { "quantity": 2, "options": ["iron"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "extra-large-platform-b",
+      "name": "Extra Large Platform B",
+      "alternate": false,
+      "outputs": [{ "item": "extra-large-platform-b", "quantity": 1 }],
+      "ingredients": [{ "quantity": 4, "options": ["iron"] }],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "extra-large-platform-c",
+      "name": "Extra Large Platform C",
+      "alternate": false,
+      "outputs": [{ "item": "extra-large-platform-c", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["iron"] },
+        { "quantity": 2, "options": ["resin"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "extra-large-resource-canister",
+      "name": "Extra Large Resource Canister",
+      "alternate": false,
+      "outputs": [{ "item": "extra-large-resource-canister", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["diamond"] },
+        { "quantity": 1, "options": ["exo-chip"] },
+        { "quantity": 2, "options": ["nanocarbon-alloy"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "extra-large-shredder",
+      "name": "Extra Large Shredder",
+      "alternate": false,
+      "outputs": [{ "item": "extra-large-shredder", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["steel"] },
+        { "quantity": 1, "options": ["tungsten-carbide"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "extra-large-storage",
+      "name": "Extra Large Storage",
+      "alternate": false,
+      "outputs": [{ "item": "extra-large-storage", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["ceramic"] },
+        { "quantity": 2, "options": ["iron"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "fault-finder",
+      "name": "Fault Finder",
+      "alternate": false,
+      "outputs": [{ "item": "fault-finder", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["astronium"] },
+        { "quantity": 1, "options": ["scrap"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "field-shelter",
+      "name": "Field Shelter",
+      "alternate": false,
+      "outputs": [{ "item": "field-shelter", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["graphene"] },
+        { "quantity": 1, "options": ["silicone"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "figurine-platform",
+      "name": "Figurine Platform",
+      "alternate": false,
+      "outputs": [{ "item": "figurine-platform", "quantity": 1 }],
+      "ingredients": [{ "quantity": 4, "options": ["iron"] }],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks",
+      "alternate": false,
+      "outputs": [{ "item": "fireworks", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["explosive-powder"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "floodlight",
+      "name": "Floodlight",
+      "alternate": false,
+      "outputs": [{ "item": "floodlight", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["tungsten"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "alternate": false,
+      "outputs": [{ "item": "glass", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["quartz"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "glitch-shelter",
+      "name": "Glitch Shelter",
+      "alternate": false,
+      "outputs": [{ "item": "glitch-shelter", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 2, "options": ["plastic"] },
+        { "quantity": 1, "options": ["titanium-alloy"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "glowsticks",
+      "name": "Glowsticks",
+      "alternate": false,
+      "outputs": [{ "item": "glowsticks", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["organic"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "graphene",
+      "name": "Graphene",
+      "alternate": false,
+      "outputs": [{ "item": "graphene", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["graphite"] },
+        { "quantity": 1, "options": ["hydrazine"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "holographic-figurine",
+      "name": "Holographic Figurine",
+      "alternate": false,
+      "outputs": [{ "item": "holographic-figurine", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["plastic"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "hoverboard",
+      "name": "Hoverboard",
+      "alternate": false,
+      "outputs": [{ "item": "hoverboard", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["exo-chip"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "hydrazine",
+      "name": "Hydrazine",
+      "alternate": false,
+      "outputs": [{ "item": "hydrazine", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["ammonium"] },
+        { "quantity": 1, "options": ["hydrogen"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "hydrazine-jet-pack",
+      "name": "Hydrazine Jet Pack",
+      "alternate": false,
+      "outputs": [{ "item": "hydrazine-jet-pack", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["titanium-alloy"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "hydrazine-thruster",
+      "name": "Hydrazine Thruster",
+      "alternate": false,
+      "outputs": [{ "item": "hydrazine-thruster", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["steel"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "inhibitor-mod",
+      "name": "Inhibitor Mod",
+      "alternate": false,
+      "outputs": [{ "item": "inhibitor-mod", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "alternate": false,
+      "outputs": [{ "item": "iron", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["hematite"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "landing-pad",
+      "name": "Landing Pad",
+      "alternate": false,
+      "outputs": [{ "item": "landing-pad", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 2, "options": ["ceramic"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "large-active-storage",
+      "name": "Large Active Storage",
+      "alternate": false,
+      "outputs": [{ "item": "large-active-storage", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["resin"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-battery",
+      "name": "Large Battery",
+      "alternate": false,
+      "outputs": [{ "item": "large-battery", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["lithium"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-curved-platform",
+      "name": "Large Curved Platform",
+      "alternate": false,
+      "outputs": [{ "item": "large-curved-platform", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["ceramic"] },
+        { "quantity": 1, "options": ["compound"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-extended-platform",
+      "name": "Large Extended Platform",
+      "alternate": false,
+      "outputs": [{ "item": "large-extended-platform", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["resin"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-fluid-soil-canister",
+      "name": "Large Fluid & Soil Canister",
+      "alternate": false,
+      "outputs": [{ "item": "large-fluid-soil-canister", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["plastic"] },
+        { "quantity": 1, "options": ["titanium-alloy"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-fog-horn",
+      "name": "Large Fog Horn",
+      "alternate": false,
+      "outputs": [{ "item": "large-fog-horn", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["plastic"] },
+        { "quantity": 1, "options": ["rubber"] },
+        { "quantity": 1, "options": ["steel"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-gas-canister",
+      "name": "Large Gas Canister",
+      "alternate": false,
+      "outputs": [{ "item": "large-gas-canister", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["silicone"] },
+        { "quantity": 1, "options": ["titanium-alloy"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-platform-a",
+      "name": "Large Platform A",
+      "alternate": false,
+      "outputs": [{ "item": "large-platform-a", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["resin"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-platform-b",
+      "name": "Large Platform B",
+      "alternate": false,
+      "outputs": [{ "item": "large-platform-b", "quantity": 1 }],
+      "ingredients": [{ "quantity": 3, "options": ["resin"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-platform-c",
+      "name": "Large Platform C",
+      "alternate": false,
+      "outputs": [{ "item": "large-platform-c", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["ceramic"] },
+        { "quantity": 1, "options": ["iron"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-print-filter",
+      "name": "Large Print Filter",
+      "alternate": false,
+      "outputs": [{ "item": "large-print-filter", "quantity": 1 }],
+      "ingredients": [{ "quantity": 3, "options": ["resin"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-printer",
+      "name": "Large Printer",
+      "alternate": false,
+      "outputs": [{ "item": "large-printer", "quantity": 1 }],
+      "ingredients": [{ "quantity": 3, "options": ["compound"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-resource-canister",
+      "name": "Large Resource Canister",
+      "alternate": false,
+      "outputs": [{ "item": "large-resource-canister", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["nanocarbon-alloy"] },
+        { "quantity": 1, "options": ["titanium"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-rover",
+      "name": "Large Rover",
+      "alternate": false,
+      "outputs": [{ "item": "large-rover", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 2, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["rubber"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "large-rover-seat",
+      "name": "Large Rover Seat",
+      "alternate": false,
+      "outputs": [{ "item": "large-rover-seat", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["compound"] },
+        { "quantity": 2, "options": ["plastic"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-rover-seat-b",
+      "name": "Large Rover Seat B",
+      "alternate": false,
+      "outputs": [{ "item": "large-rover-seat-b", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["compound"] },
+        { "quantity": 2, "options": ["plastic"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-sensor-hoop-a",
+      "name": "Large Sensor Hoop A",
+      "alternate": false,
+      "outputs": [{ "item": "large-sensor-hoop-a", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["quartz"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "large-sensor-hoop-b",
+      "name": "Large Sensor Hoop B",
+      "alternate": false,
+      "outputs": [{ "item": "large-sensor-hoop-b", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 2, "options": ["zinc"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "large-sensor-ring",
+      "name": "Large Sensor Ring",
+      "alternate": false,
+      "outputs": [{ "item": "large-sensor-ring", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-shredder",
+      "name": "Large Shredder",
+      "alternate": false,
+      "outputs": [{ "item": "large-shredder", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["iron"] },
+        { "quantity": 1, "options": ["tungsten-carbide"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-shuttle",
+      "name": "Large Shuttle",
+      "alternate": false,
+      "outputs": [{ "item": "large-shuttle", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["ceramic"] },
+        { "quantity": 2, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["titanium-alloy"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "large-solar-panel",
+      "name": "Large Solar Panel",
+      "alternate": false,
+      "outputs": [{ "item": "large-solar-panel", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 1, "options": ["copper"] },
+        { "quantity": 1, "options": ["glass"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-stacked-platform",
+      "name": "Large Stacked Platform",
+      "alternate": false,
+      "outputs": [{ "item": "large-stacked-platform", "quantity": 1 }],
+      "ingredients": [{ "quantity": 3, "options": ["resin"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-storage",
+      "name": "Large Storage",
+      "alternate": false,
+      "outputs": [{ "item": "large-storage", "quantity": 1 }],
+      "ingredients": [{ "quantity": 3, "options": ["ceramic"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-storage-silo-a",
+      "name": "Large Storage Silo A",
+      "alternate": false,
+      "outputs": [{ "item": "large-storage-silo-a", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["steel"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-storage-silo-b",
+      "name": "Large Storage Silo B",
+      "alternate": false,
+      "outputs": [{ "item": "large-storage-silo-b", "quantity": 1 }],
+      "ingredients": [{ "quantity": 3, "options": ["steel"] }],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-t-platform",
+      "name": "Large T-Platform",
+      "alternate": false,
+      "outputs": [{ "item": "large-t-platform", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "large-wind-turbine",
+      "name": "Large Wind Turbine",
+      "alternate": false,
+      "outputs": [{ "item": "large-wind-turbine", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 1, "options": ["ceramic"] },
+        { "quantity": 1, "options": ["glass"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "leveling-block",
+      "name": "Leveling Block",
+      "alternate": false,
+      "outputs": [{ "item": "leveling-block", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["soil"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "medium-battery",
+      "name": "Medium Battery",
+      "alternate": false,
+      "outputs": [{ "item": "medium-battery", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["lithium"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-buggy-horn",
+      "name": "Medium Buggy Horn",
+      "alternate": false,
+      "outputs": [{ "item": "medium-buggy-horn", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["plastic"] },
+        { "quantity": 1, "options": ["rubber"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-fluid-soil-canister",
+      "name": "Medium Fluid & Soil Canister",
+      "alternate": false,
+      "outputs": [{ "item": "medium-fluid-soil-canister", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["plastic"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-gas-canister",
+      "name": "Medium Gas Canister",
+      "alternate": false,
+      "outputs": [{ "item": "medium-gas-canister", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["silicone"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-generator",
+      "name": "Medium Generator",
+      "alternate": false,
+      "outputs": [{ "item": "medium-generator", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["tungsten"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-platform-a",
+      "name": "Medium Platform A",
+      "alternate": false,
+      "outputs": [{ "item": "medium-platform-a", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["resin"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-platform-b",
+      "name": "Medium Platform B",
+      "alternate": false,
+      "outputs": [{ "item": "medium-platform-b", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["resin"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-platform-c",
+      "name": "Medium Platform C",
+      "alternate": false,
+      "outputs": [{ "item": "medium-platform-c", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["resin"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-print-filter",
+      "name": "Medium Print Filter",
+      "alternate": false,
+      "outputs": [{ "item": "medium-print-filter", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["resin"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-printer",
+      "name": "Medium Printer",
+      "alternate": false,
+      "outputs": [{ "item": "medium-printer", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["compound"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-resource-canister",
+      "name": "Medium Resource Canister",
+      "alternate": false,
+      "outputs": [{ "item": "medium-resource-canister", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["plastic"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-rover",
+      "name": "Medium Rover",
+      "alternate": false,
+      "outputs": [{ "item": "medium-rover", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["plastic"] },
+        { "quantity": 1, "options": ["rubber"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "medium-sensor-arch",
+      "name": "Medium Sensor Arch",
+      "alternate": false,
+      "outputs": [{ "item": "medium-sensor-arch", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "medium-shredder",
+      "name": "Medium Shredder",
+      "alternate": false,
+      "outputs": [{ "item": "medium-shredder", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["iron"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-shuttle",
+      "name": "Medium Shuttle",
+      "alternate": false,
+      "outputs": [{ "item": "medium-shuttle", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 2, "options": ["ceramic"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "medium-solar-panel",
+      "name": "Medium Solar Panel",
+      "alternate": false,
+      "outputs": [{ "item": "medium-solar-panel", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["copper"] },
+        { "quantity": 1, "options": ["glass"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-stacked-platform",
+      "name": "Medium Stacked Platform",
+      "alternate": false,
+      "outputs": [{ "item": "medium-stacked-platform", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["resin"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-storage",
+      "name": "Medium Storage",
+      "alternate": false,
+      "outputs": [{ "item": "medium-storage", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["resin"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-storage-silo",
+      "name": "Medium Storage Silo",
+      "alternate": false,
+      "outputs": [{ "item": "medium-storage-silo", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["titanium"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-t-platform",
+      "name": "Medium T-Platform",
+      "alternate": false,
+      "outputs": [{ "item": "medium-t-platform", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["resin"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "medium-wind-turbine",
+      "name": "Medium Wind Turbine",
+      "alternate": false,
+      "outputs": [{ "item": "medium-wind-turbine", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["ceramic"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "nanocarbon-alloy",
+      "name": "Nanocarbon Alloy",
+      "alternate": false,
+      "outputs": [{ "item": "nanocarbon-alloy", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["helium"] },
+        { "quantity": 1, "options": ["steel"] },
+        { "quantity": 1, "options": ["titanium-alloy"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "narrow-mod",
+      "name": "Narrow Mod",
+      "alternate": false,
+      "outputs": [{ "item": "narrow-mod", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "noxothane",
+      "name": "Noxothane",
+      "alternate": false,
+      "outputs": [{ "item": "noxothane", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["mutant-elegant-spewflower-seed"] },
+        { "quantity": 1, "options": ["sturdysquash-sample"] }
+      ],
+      "stations": ["cauldrangea"]
+    },
+    {
+      "id": "omnugget",
+      "name": "Omnugget",
+      "alternate": false,
+      "outputs": [{ "item": "omnugget", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["cosmic-automaton"] },
+        { "quantity": 1, "options": ["cosmic-squash"] },
+        { "quantity": 1, "options": ["noxomaton-002"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "oxygen-filters",
+      "name": "Oxygen Filters",
+      "alternate": false,
+      "outputs": [{ "item": "oxygen-filters", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["resin"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "oxygen-tank",
+      "name": "Oxygen Tank",
+      "alternate": false,
+      "outputs": [{ "item": "oxygen-tank", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["glass"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "oxygenator",
+      "name": "Oxygenator",
+      "alternate": false,
+      "outputs": [{ "item": "oxygenator", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["ceramic"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "packager",
+      "name": "Packager",
+      "alternate": false,
+      "outputs": [{ "item": "packager", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["graphite"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "paver",
+      "name": "Paver",
+      "alternate": false,
+      "outputs": [{ "item": "paver", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 1, "options": ["silicone"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "plastic",
+      "name": "Plastic",
+      "alternate": false,
+      "outputs": [{ "item": "plastic", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["carbon"] },
+        { "quantity": 1, "options": ["compound"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "portable-d-cipher",
+      "name": "Portable D-Cipher",
+      "alternate": false,
+      "outputs": [{ "item": "portable-d-cipher", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["alpha-storm-data"] },
+        { "quantity": 1, "options": ["tungsten"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "portable-oxygenator",
+      "name": "Portable Oxygenator",
+      "alternate": false,
+      "outputs": [{ "item": "portable-oxygenator", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["nanocarbon-alloy"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "large-solar-panel-power",
+      "name": "Power (Large Solar Panel)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 8 }],
+      "ingredients": [],
+      "stations": ["large-solar-panel"]
+    },
+    {
+      "id": "large-wind-turbine-power",
+      "name": "Power (Large Wind Turbine)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 4.8 }],
+      "ingredients": [],
+      "stations": ["large-wind-turbine"]
+    },
+    {
+      "id": "medium-generator-power",
+      "name": "Power (Medium Generator)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 1080 }],
+      "ingredients": [{ "quantity": 1, "options": ["carbon"] }],
+      "stations": ["medium-generator"]
+    },
+    {
+      "id": "medium-solar-panel-power",
+      "name": "Power (Medium Solar Panel)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 4 }],
+      "ingredients": [],
+      "stations": ["medium-solar-panel"]
+    },
+    {
+      "id": "medium-wind-turbine-power",
+      "name": "Power (Medium Wind Turbine)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 2.4 }],
+      "ingredients": [],
+      "stations": ["medium-wind-turbine"]
+    },
+    {
+      "id": "qt-rtg-power",
+      "name": "Power (QT-RTG)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["qt-rtg"]
+    },
+    {
+      "id": "rtg-power",
+      "name": "Power (RTG)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 4 }],
+      "ingredients": [],
+      "stations": ["rtg"]
+    },
+    {
+      "id": "small-generator-power",
+      "name": "Power (Small Generator)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 240 }],
+      "ingredients": [{ "quantity": 1, "options": ["organic"] }],
+      "stations": ["small-generator"]
+    },
+    {
+      "id": "small-solar-panel-power",
+      "name": "Power (Small Solar Panel)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 1 }],
+      "ingredients": [],
+      "stations": ["small-solar-panel"]
+    },
+    {
+      "id": "small-wind-turbine-power",
+      "name": "Power (Small Wind Turbine)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 0.72 }],
+      "ingredients": [],
+      "stations": ["small-wind-turbine"]
+    },
+    {
+      "id": "solar-array-power",
+      "name": "Power (Solar Array)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 14 }],
+      "ingredients": [],
+      "stations": ["solar-array"]
+    },
+    {
+      "id": "wrecked-solar-array-power",
+      "name": "Power (Wrecked Solar Array)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 64 }],
+      "ingredients": [],
+      "stations": ["wrecked-solar-array"]
+    },
+    {
+      "id": "xl-wind-turbine-power",
+      "name": "Power (XL Wind Turbine)",
+      "alternate": false,
+      "outputs": [{ "item": "power", "quantity": 8.16 }],
+      "ingredients": [],
+      "stations": ["xl-wind-turbine"]
+    },
+    {
+      "id": "power-cells",
+      "name": "Power Cells",
+      "alternate": false,
+      "outputs": [{ "item": "power-cells", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["graphite"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "power-extenders",
+      "name": "Power Extenders",
+      "alternate": false,
+      "outputs": [{ "item": "power-extenders", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["copper"] }],
+      "stations": ["backpack-printer", "small-printer"]
+    },
+    {
+      "id": "power-sensor",
+      "name": "Power Sensor",
+      "alternate": false,
+      "outputs": [{ "item": "power-sensor", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["copper"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "power-switch",
+      "name": "Power Switch",
+      "alternate": false,
+      "outputs": [{ "item": "power-switch", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["copper"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "probe-scanner",
+      "name": "Probe Scanner",
+      "alternate": false,
+      "outputs": [{ "item": "probe-scanner", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["steel"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "proximity-repeater",
+      "name": "Proximity Repeater",
+      "alternate": false,
+      "outputs": [{ "item": "proximity-repeater", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "pum-kn-shelter",
+      "name": "PUM-KN Shelter",
+      "alternate": false,
+      "outputs": [{ "item": "pum-kn-shelter", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["carbon"] },
+        { "quantity": 1, "options": ["clay"] },
+        { "quantity": 1, "options": ["plastic"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "rail-car",
+      "name": "Rail Car",
+      "alternate": false,
+      "outputs": [{ "item": "rail-car", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 2, "options": ["resin"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "rail-engine",
+      "name": "Rail Engine",
+      "alternate": false,
+      "outputs": [{ "item": "rail-engine", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["copper"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "rail-junction-bundle",
+      "name": "Rail Junction Bundle",
+      "alternate": false,
+      "outputs": [{ "item": "rail-junction-bundle", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["aluminum"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "rail-post-bundle",
+      "name": "Rail Post Bundle",
+      "alternate": false,
+      "outputs": [{ "item": "rail-post-bundle", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "rail-station",
+      "name": "Rail Station",
+      "alternate": false,
+      "outputs": [{ "item": "rail-station", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["copper"] },
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 2, "options": ["titanium"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "recreational-sphere",
+      "name": "Recreational Sphere",
+      "alternate": false,
+      "outputs": [{ "item": "recreational-sphere", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 1, "options": ["rubber"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "research-chamber",
+      "name": "Research Chamber",
+      "alternate": false,
+      "outputs": [{ "item": "research-chamber", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["compound"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "rover-seat",
+      "name": "Rover Seat",
+      "alternate": false,
+      "outputs": [{ "item": "rover-seat", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["compound"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "rtg",
+      "name": "RTG",
+      "alternate": false,
+      "outputs": [{ "item": "rtg", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["lithium"] },
+        { "quantity": 1, "options": ["nanocarbon-alloy"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "rubber",
+      "name": "Rubber",
+      "alternate": false,
+      "outputs": [{ "item": "rubber", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["organic"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "ruby",
+      "name": "RUBY",
+      "alternate": false,
+      "outputs": [{ "item": "ruby", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "soup",
+      "name": "S.O.U.P.",
+      "alternate": false,
+      "outputs": [{ "item": "soup", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["leek"] },
+        { "quantity": 1, "options": ["sturdysquash-sample"] }
+      ],
+      "stations": ["cauldrangea"]
+    },
+    {
+      "id": "shelter",
+      "name": "Shelter",
+      "alternate": false,
+      "outputs": [{ "item": "shelter", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["plastic"] },
+        { "quantity": 2, "options": ["silicone"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "silicone",
+      "name": "Silicone",
+      "alternate": false,
+      "outputs": [{ "item": "silicone", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["methane"] },
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "small-battery",
+      "name": "Small Battery",
+      "alternate": false,
+      "outputs": [{ "item": "small-battery", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "small-camera",
+      "name": "Small Camera",
+      "alternate": false,
+      "outputs": [{ "item": "small-camera", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["exo-chip"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "small-canister",
+      "name": "Small Canister",
+      "alternate": false,
+      "outputs": [{ "item": "small-canister", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["resin"] }],
+      "stations": ["backpack-printer", "small-printer"]
+    },
+    {
+      "id": "small-generator",
+      "name": "Small Generator",
+      "alternate": false,
+      "outputs": [{ "item": "small-generator", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["compound"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "small-print-filter",
+      "name": "Small Print Filter",
+      "alternate": false,
+      "outputs": [{ "item": "small-print-filter", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["resin"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "small-printer",
+      "name": "Small Printer",
+      "alternate": false,
+      "outputs": [{ "item": "small-printer", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["compound"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "small-shuttle",
+      "name": "Small Shuttle",
+      "alternate": false,
+      "outputs": [{ "item": "small-shuttle", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["aluminum"] }],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "small-solar",
+      "name": "Small Solar",
+      "alternate": false,
+      "outputs": [{ "item": "small-solar", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["copper"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "small-trumpet-horn",
+      "name": "Small Trumpet Horn",
+      "alternate": false,
+      "outputs": [{ "item": "small-trumpet-horn", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["resin"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "small-wind-turbine",
+      "name": "Small Wind Turbine",
+      "alternate": false,
+      "outputs": [{ "item": "small-wind-turbine", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["ceramic"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "smelting-furnace",
+      "name": "Smelting Furnace",
+      "alternate": false,
+      "outputs": [{ "item": "smelting-furnace", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["compound"] },
+        { "quantity": 2, "options": ["resin"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "soil-centrifuge",
+      "name": "Soil Centrifuge",
+      "alternate": false,
+      "outputs": [{ "item": "soil-centrifuge", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 2, "options": ["compound"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "solar-array",
+      "name": "Solar Array",
+      "alternate": false,
+      "outputs": [{ "item": "solar-array", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 1, "options": ["copper"] },
+        { "quantity": 1, "options": ["glass"] },
+        { "quantity": 1, "options": ["graphene"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "solid-fuel-jump-jet",
+      "name": "Solid-Fuel Jump Jet",
+      "alternate": false,
+      "outputs": [{ "item": "solid-fuel-jump-jet", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["aluminum-alloy"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "solid-fuel-thruster",
+      "name": "Solid-Fuel Thruster",
+      "alternate": false,
+      "outputs": [{ "item": "solid-fuel-thruster", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["ammonium"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "splitter",
+      "name": "Splitter",
+      "alternate": false,
+      "outputs": [{ "item": "splitter", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["copper"] },
+        { "quantity": 1, "options": ["graphite"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "squasholine",
+      "name": "Squasholine",
+      "alternate": false,
+      "outputs": [{ "item": "squasholine", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["sturdysquash-sample"] }],
+      "stations": ["cauldrangea"]
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "alternate": false,
+      "outputs": [{ "item": "steel", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["argon"] },
+        { "quantity": 1, "options": ["carbon"] },
+        { "quantity": 1, "options": ["iron"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "storage-sensor",
+      "name": "Storage Sensor",
+      "alternate": false,
+      "outputs": [{ "item": "storage-sensor", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 1, "options": ["zinc"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "tall-platform",
+      "name": "Tall Platform",
+      "alternate": false,
+      "outputs": [{ "item": "tall-platform", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["ceramic"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "tall-rail-post-bundle",
+      "name": "Tall Rail Post Bundle",
+      "alternate": false,
+      "outputs": [{ "item": "tall-rail-post-bundle", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["resin"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "tall-storage",
+      "name": "Tall Storage",
+      "alternate": false,
+      "outputs": [{ "item": "tall-storage", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["ceramic"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "tapper",
+      "name": "Tapper",
+      "alternate": false,
+      "outputs": [{ "item": "tapper", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["aluminum"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "terrain-analyzer",
+      "name": "Terrain Analyzer",
+      "alternate": false,
+      "outputs": [{ "item": "terrain-analyzer", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "tether",
+      "name": "Tether",
+      "alternate": false,
+      "outputs": [{ "item": "tether", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["compound"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "alternate": false,
+      "outputs": [{ "item": "titanium", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["titanite"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "titanium-alloy",
+      "name": "Titanium Alloy",
+      "alternate": false,
+      "outputs": [{ "item": "titanium-alloy", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["graphene"] },
+        { "quantity": 1, "options": ["nitrogen"] },
+        { "quantity": 1, "options": ["titanium"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "tractor",
+      "name": "Tractor",
+      "alternate": false,
+      "outputs": [{ "item": "tractor", "quantity": 1 }],
+      "ingredients": [{ "quantity": 2, "options": ["aluminum"] }],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "trade-platform",
+      "name": "Trade Platform",
+      "alternate": false,
+      "outputs": [{ "item": "trade-platform", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["iron"] },
+        { "quantity": 1, "options": ["tungsten"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "trailer",
+      "name": "Trailer",
+      "alternate": false,
+      "outputs": [{ "item": "trailer", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum"] },
+        { "quantity": 1, "options": ["compound"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "tungsten",
+      "name": "Tungsten",
+      "alternate": false,
+      "outputs": [{ "item": "tungsten", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["wolframite"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    },
+    {
+      "id": "tungsten-carbide",
+      "name": "Tungsten Carbide",
+      "alternate": false,
+      "outputs": [{ "item": "tungsten-carbide", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["carbon"] },
+        { "quantity": 1, "options": ["tungsten"] }
+      ],
+      "stations": ["chemistry-lab"]
+    },
+    {
+      "id": "unknown-biofuel",
+      "name": "Unknown Biofuel",
+      "alternate": false,
+      "outputs": [{ "item": "unknown-biofuel", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["resipound"] },
+        { "quantity": 1, "options": ["sturdysquash-sample"] }
+      ],
+      "stations": ["cauldrangea"]
+    },
+    {
+      "id": "vault-seeker",
+      "name": "Vault Seeker",
+      "alternate": false,
+      "outputs": [{ "item": "vault-seeker", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["aluminum"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "vtol",
+      "name": "VTOL",
+      "alternate": false,
+      "outputs": [{ "item": "vtol", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["silicone"] },
+        { "quantity": 1, "options": ["tungsten-carbide"] }
+      ],
+      "stations": ["medium-printer"]
+    },
+    {
+      "id": "wide-mod",
+      "name": "Wide Mod",
+      "alternate": false,
+      "outputs": [{ "item": "wide-mod", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["zinc"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "winch",
+      "name": "Winch",
+      "alternate": false,
+      "outputs": [{ "item": "winch", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["exo-chip"] },
+        { "quantity": 1, "options": ["rubber"] }
+      ],
+      "stations": ["small-printer"]
+    },
+    {
+      "id": "worklight",
+      "name": "Worklight",
+      "alternate": false,
+      "outputs": [{ "item": "worklight", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["copper"] }],
+      "stations": ["backpack-printer"]
+    },
+    {
+      "id": "xl-extended-platform",
+      "name": "XL Extended Platform",
+      "alternate": false,
+      "outputs": [{ "item": "xl-extended-platform", "quantity": 1 }],
+      "ingredients": [{ "quantity": 3, "options": ["resin"] }],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "xl-sensor-arch",
+      "name": "XL Sensor Arch",
+      "alternate": false,
+      "outputs": [{ "item": "xl-sensor-arch", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["quartz"] },
+        { "quantity": 2, "options": ["zinc"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "xl-sensor-canopy",
+      "name": "XL Sensor Canopy",
+      "alternate": false,
+      "outputs": [{ "item": "xl-sensor-canopy", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["quartz"] },
+        { "quantity": 2, "options": ["zinc"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "xl-sensor-hoop-a",
+      "name": "XL Sensor Hoop A",
+      "alternate": false,
+      "outputs": [{ "item": "xl-sensor-hoop-a", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 2, "options": ["quartz"] },
+        { "quantity": 2, "options": ["zinc"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "xl-sensor-hoop-b",
+      "name": "XL Sensor Hoop B",
+      "alternate": false,
+      "outputs": [{ "item": "xl-sensor-hoop-b", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["quartz"] },
+        { "quantity": 3, "options": ["zinc"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "xl-wind-turbine",
+      "name": "XL Wind Turbine",
+      "alternate": false,
+      "outputs": [{ "item": "xl-wind-turbine", "quantity": 1 }],
+      "ingredients": [
+        { "quantity": 1, "options": ["aluminum-alloy"] },
+        { "quantity": 1, "options": ["ceramic"] },
+        { "quantity": 1, "options": ["graphene"] },
+        { "quantity": 1, "options": ["iron"] }
+      ],
+      "stations": ["large-printer"]
+    },
+    {
+      "id": "zinc",
+      "name": "Zinc",
+      "alternate": false,
+      "outputs": [{ "item": "zinc", "quantity": 1 }],
+      "ingredients": [{ "quantity": 1, "options": ["sphalerite"] }],
+      "stations": ["portable-smelting-furnace", "smelting-furnace"]
+    }
+  ]
+}

@@ -15,7 +15,7 @@ import {
 import { Check, GitBranch, Inbox, LayoutGrid, ListTree, RotateCcw } from 'lucide-react'
 import { useEffect, useEffectEvent, useRef, useState } from 'react'
 import { Button } from '@/components/ui/button'
-import { createLayoutEngine, layoutNodes, STEP_HEIGHT, STEP_WIDTH } from './layout'
+import { layoutNodes, STEP_HEIGHT, STEP_WIDTH } from './layout'
 import { StepForm } from './step-form'
 
 const stepIcons = {
@@ -110,30 +110,25 @@ function WorkflowCanvas() {
   })
 
   useEffect(() => {
-    let active = true
-    let elk: ReturnType<typeof createLayoutEngine> | undefined
+    const request = new AbortController()
 
     async function arrange() {
       try {
-        elk = createLayoutEngine()
-        const arrangedNodes = await layoutNodes(elk, graph.nodes, graph.edges)
+        const arrangedNodes = await layoutNodes(graph.nodes, graph.edges, request.signal)
 
-        if (active) {
+        if (!request.signal.aborted) {
           layoutToFit.current = arrangedNodes
           setNodes(arrangedNodes)
           setLayoutError(false)
         }
       } catch {
-        if (active) setLayoutError(true)
+        if (!request.signal.aborted) setLayoutError(true)
       }
     }
 
     void arrange()
 
-    return () => {
-      active = false
-      elk?.terminateWorker()
-    }
+    return () => request.abort()
   }, [graph, setNodes])
 
   useEffect(() => {
@@ -182,7 +177,7 @@ function WorkflowCanvas() {
               <LayoutGrid aria-hidden="true" /> 자동 정렬
             </Button>
           </div>
-          <div className="h-80 min-h-72 bg-muted/50 sm:h-[min(60vh,33rem)]">
+          <div className="h-80 min-h-72 bg-muted/50 backdrop-blur-xs sm:h-[min(60vh,33rem)]">
             <ReactFlow
               nodes={nodes}
               edges={graph.edges}

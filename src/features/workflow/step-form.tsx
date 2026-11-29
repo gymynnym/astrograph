@@ -3,6 +3,14 @@ import { Plus } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select'
 
 type StepFormProps = {
   steps: { id: string; label: string }[]
@@ -10,6 +18,7 @@ type StepFormProps = {
 }
 
 export function StepForm({ steps, onAdd }: StepFormProps) {
+  const sources = steps.map(({ id, label }) => ({ value: id, label }))
   const form = useForm({
     defaultValues: { label: '', source: 'review' },
     onSubmit: ({ value, formApi }) => {
@@ -65,20 +74,27 @@ export function StepForm({ steps, onAdd }: StepFormProps) {
           {(field) => (
             <div className="space-y-2">
               <Label htmlFor={field.name}>연결할 이전 단계</Label>
-              <select
-                id={field.name}
+              <Select
+                items={sources}
                 name={field.name}
                 value={field.state.value}
-                onBlur={field.handleBlur}
-                onChange={(event) => field.handleChange(event.target.value)}
-                className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm shadow-xs focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
+                onValueChange={(value) => {
+                  if (value !== null && value !== field.state.value) field.handleChange(value)
+                }}
               >
-                {steps.map((step) => (
-                  <option key={step.id} value={step.id}>
-                    {step.label}
-                  </option>
-                ))}
-              </select>
+                <SelectTrigger id={field.name} className="w-full" onBlur={field.handleBlur}>
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent alignItemWithTrigger={false}>
+                  <SelectGroup>
+                    {sources.map(({ label, value }) => (
+                      <SelectItem key={value} value={value}>
+                        {label}
+                      </SelectItem>
+                    ))}
+                  </SelectGroup>
+                </SelectContent>
+              </Select>
             </div>
           )}
         </form.Field>

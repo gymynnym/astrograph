@@ -1,9 +1,7 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
   "plugins": ["eslint", "typescript", "unicorn", "oxc", "react", "jsx-a11y"],
-  "categories": {
-    "correctness": "error"
-  },
+  "categories": { "correctness": "error" },
   "rules": {
     "jsx-a11y/prefer-tag-over-role": "warn",
     "react/set-state-in-effect": "warn"
@@ -12,15 +10,11 @@
   "overrides": [
     {
       "files": ["src/**/*.{ts,tsx}"],
-      "env": {
-        "browser": true
-      }
+      "env": { "browser": true }
     },
     {
-      "files": ["vite.config.ts"],
-      "env": {
-        "node": true
-      }
+      "files": [".github/scripts/**/*.mjs", "vite.config.ts"],
+      "env": { "node": true }
     }
   ]
 }

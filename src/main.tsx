@@ -3,7 +3,14 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import '@xyflow/react/dist/style.css'
 import './index.css'
+import { initialLocale } from './features/astroneer/localization'
+import { initializeTheme } from './features/astroneer/theme-toggle'
+import { migrateLegacyPreferences } from './lib/preferences'
 import { routeTree } from './routeTree.gen'
+
+migrateLegacyPreferences()
+document.documentElement.lang = initialLocale()
+initializeTheme()
 
 const router = createRouter({ routeTree })
 

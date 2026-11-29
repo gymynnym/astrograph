@@ -9,13 +9,18 @@
     "partitionByNewline": true
   },
   "sortPackageJson": false,
-  "ignorePatterns": ["**/dist/", "**/.tanstack/", "src/routeTree.gen.ts", "package-lock.json"],
+  "ignorePatterns": [
+    "**/dist/",
+    "**/.tanstack/",
+    "src/routeTree.gen.ts",
+    "work/astrograph-concept.html",
+    "work/astrograph-preview.html",
+    "pnpm-lock.yaml"
+  ],
   "overrides": [
     {
       "files": ["**/*.{css,yml,yaml}"],
-      "options": {
-        "singleQuote": false
-      }
+      "options": { "singleQuote": false }
     }
   ]
 }

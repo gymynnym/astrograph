@@ -1,39 +1,189 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "./assets/fonts/sarasa-ui.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 @theme inline {
+  --font-sans: var(--astrograph-sans);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
-  --color-card-foreground: var(--foreground);
-  --color-popover: var(--card);
-  --color-popover-foreground: var(--foreground);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--muted);
-  --color-secondary-foreground: var(--foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
-  --color-accent-foreground: var(--primary);
+  --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
 }
 
+@layer base {
+  [lang] {
+    --astrograph-region-font: ui-sans-serif;
+    --astrograph-sans: "Sarasa UI Latin", var(--astrograph-region-font), system-ui, sans-serif;
+    font-family: var(--astrograph-sans);
+  }
+
+  [lang]:lang(ko) {
+    --astrograph-region-font:
+      "Sarasa UI K", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR";
+  }
+
+  [lang]:lang(ja) {
+    --astrograph-region-font:
+      "Sarasa UI J", "Hiragino Sans", "Yu Gothic UI", Meiryo, "Noto Sans CJK JP";
+  }
+
+  [lang]:lang(zh-CN) {
+    --astrograph-region-font:
+      "Sarasa UI SC", "PingFang SC", "Microsoft YaHei UI", "Noto Sans CJK SC";
+  }
+}
+
 :root {
-  --background: oklch(0.985 0.004 162);
-  --foreground: oklch(0.22 0.022 170);
-  --card: oklch(1 0 0);
-  --primary: oklch(0.42 0.085 165);
-  --primary-foreground: oklch(0.99 0.005 162);
-  --muted: oklch(0.958 0.008 170);
-  --muted-foreground: oklch(0.45 0.023 172);
-  --accent: oklch(0.94 0.022 161);
-  --destructive: oklch(0.5 0.19 25);
-  --border: oklch(0.902 0.012 166);
-  --input: oklch(0.844 0.014 167);
-  --ring: oklch(0.58 0.09 165);
+  color-scheme: light dark;
+  --radius: 0.625rem;
+  --background: light-dark(oklch(1 0 0), oklch(0.145 0 0));
+  --foreground: light-dark(oklch(0.145 0 0), oklch(0.985 0 0));
+  --card: light-dark(oklch(1 0 0), oklch(0.205 0 0));
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+  --primary: #4798e9;
+  --primary-foreground: oklch(0.145 0 0);
+  --secondary: light-dark(oklch(0.97 0 0), oklch(0.269 0 0));
+  --secondary-foreground: light-dark(oklch(0.205 0 0), oklch(0.985 0 0));
+  --muted: var(--secondary);
+  --muted-foreground: light-dark(oklch(0.556 0 0), oklch(0.708 0 0));
+  --accent: var(--secondary);
+  --accent-foreground: var(--secondary-foreground);
+  --destructive: light-dark(oklch(0.577 0.245 27.325), oklch(0.704 0.191 22.216));
+  --border: light-dark(oklch(0.922 0 0), oklch(1 0 0 / 10%));
+  --input: light-dark(oklch(0.922 0 0), oklch(1 0 0 / 15%));
+  --ring: light-dark(oklch(0.708 0 0), oklch(0.556 0 0));
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+@utility transition-header-icon {
+  transition-property: opacity, filter, rotate, scale, translate;
+  transition-duration: 240ms;
+  transition-timing-function: cubic-bezier(0.22, 1.35, 0.4, 1);
+}
+
+@utility transition-header-toggle {
+  transition-property: opacity, rotate, scale;
+  transition-duration: 380ms;
+  transition-timing-function: cubic-bezier(0.22, 1.75, 0.4, 1);
+}
+
+@layer components {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-slot="popover-content"] {
+      --popover-offset-x: 0px;
+      --popover-offset-y: 0px;
+      animation: var(--popover-motion), var(--popover-fade);
+    }
+
+    /* Keep opacity off the popover container so the surface can blur the page behind it. */
+    [data-slot="popover-content"]:has(> [data-slot="popover-surface"]) {
+      animation: var(--popover-motion);
+    }
+
+    [data-slot="popover-content"] > :is([data-slot="popover-body"], [data-slot="popover-outline"]),
+    [data-slot="popover-content"][data-state="closed"] > [data-slot="popover-surface"] {
+      animation: var(--popover-fade);
+    }
+
+    [data-slot="popover-content"][data-side="bottom"] {
+      --popover-offset-y: -6px;
+    }
+
+    [data-slot="popover-content"][data-side="left"] {
+      --popover-offset-x: 6px;
+    }
+
+    [data-slot="popover-content"][data-side="right"] {
+      --popover-offset-x: -6px;
+    }
+
+    [data-slot="popover-content"][data-side="top"] {
+      --popover-offset-y: 6px;
+    }
+
+    [data-slot="popover-content"][data-state="open"] {
+      --popover-timing: 340ms cubic-bezier(0.22, 1.75, 0.4, 1);
+      --popover-motion: popover-open var(--popover-timing);
+      --popover-fade: popover-fade-in var(--popover-timing);
+    }
+
+    [data-slot="popover-content"][data-state="open"] > [data-slot="popover-surface"] {
+      animation: popover-tint-in var(--popover-timing);
+    }
+
+    [data-slot="popover-content"][data-state="closed"] {
+      --popover-timing: 180ms cubic-bezier(0.4, 0, 0.75, 1) both;
+      --popover-motion: popover-close var(--popover-timing);
+      --popover-fade: popover-fade-out var(--popover-timing);
+    }
+
+    @keyframes popover-open {
+      from {
+        transform: translate(var(--popover-offset-x), var(--popover-offset-y)) scale(0.94);
+      }
+
+      to {
+        transform: none;
+      }
+    }
+
+    @keyframes popover-close {
+      from {
+        transform: none;
+      }
+
+      to {
+        transform: translate(var(--popover-offset-x), var(--popover-offset-y)) scale(0.96);
+      }
+    }
+
+    @keyframes popover-fade-in {
+      from {
+        opacity: 0;
+      }
+    }
+
+    @keyframes popover-fade-out {
+      to {
+        opacity: 0;
+      }
+    }
+
+    @keyframes popover-tint-in {
+      from {
+        background-color: transparent;
+      }
+    }
+  }
 }
 
 @layer base {
