@@ -11,7 +11,6 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as LocaleRouteImport } from './routes/$locale'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as LocaleItemsItemIdRouteImport } from './routes/$locale.items.$itemId'
 
 const IndexRoute = IndexRouteImport.update({
@@ -24,11 +23,6 @@ const LocaleRoute = LocaleRouteImport.update({
   path: '/$locale',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const LocaleItemsItemIdRoute = LocaleItemsItemIdRouteImport.update({
   id: '/items/$itemId',
   path: '/items/$itemId',
@@ -38,34 +32,30 @@ const LocaleItemsItemIdRoute = LocaleItemsItemIdRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$locale': typeof LocaleRouteWithChildren
-  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$locale/items/$itemId': typeof LocaleItemsItemIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$locale': typeof LocaleRouteWithChildren
-  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$locale/items/$itemId': typeof LocaleItemsItemIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/$locale': typeof LocaleRouteWithChildren
-  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$locale/items/$itemId': typeof LocaleItemsItemIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/$locale' | '/sitemap.xml' | '/$locale/items/$itemId'
+  fullPaths: '/' | '/$locale' | '/$locale/items/$itemId'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/$locale' | '/sitemap.xml' | '/$locale/items/$itemId'
-  id: '__root__' | '/' | '/$locale' | '/sitemap.xml' | '/$locale/items/$itemId'
+  to: '/' | '/$locale' | '/$locale/items/$itemId'
+  id: '__root__' | '/' | '/$locale' | '/$locale/items/$itemId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   LocaleRoute: typeof LocaleRouteWithChildren
-  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -82,13 +72,6 @@ declare module '@tanstack/react-router' {
       path: '/$locale'
       fullPath: '/$locale'
       preLoaderRoute: typeof LocaleRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$locale/items/$itemId': {
@@ -115,7 +98,6 @@ const LocaleRouteWithChildren =
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   LocaleRoute: LocaleRouteWithChildren,
-  SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

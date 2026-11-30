@@ -1,12 +1,12 @@
 import { directSources } from './acquisition'
 import { formatRecipeInputs, locationsFor, methodName } from './acquisition-labels'
-import { bundledCatalog, type Catalog } from './catalog'
+import type { Catalog } from './catalog'
 import { itemName, languageOrder, type Locale, strings, translate } from './localization'
 import { buildPlan, type PlanItem } from './plan'
 
 export const siteOrigin = 'https://astrograph.akuk.in'
 
-function itemPath(locale: Locale, id: string) {
+export function itemPath(locale: Locale, id: string) {
   return `/${locale}/items/${encodeURIComponent(id)}`
 }
 
@@ -83,15 +83,4 @@ export function itemHead(catalog: Catalog, id: string, locale: Locale) {
     locale,
   )
   return pageHead(locale, title, acquisitionSummary(catalog, entry, locale), id)
-}
-
-export function sitemap() {
-  const paths = languageOrder.flatMap((locale) =>
-    bundledCatalog.items.map((item) => itemPath(locale, item.id)),
-  )
-  return (
-    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-    paths.map((path) => `<url><loc>${siteOrigin}${path}</loc></url>`).join('\n') +
-    '</urlset>'
-  )
 }

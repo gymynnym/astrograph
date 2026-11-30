@@ -144,7 +144,6 @@ const messages = {
     '게임 속 자원 이미지',
     '游戏内资源图像',
   ],
-  openModelFile: ['Open STL', 'STL を開く', 'STL 열기', '打开 STL'],
   rotateModelLeft: ['Rotate left', '左に回転', '왼쪽으로 회전', '向左旋转'],
   rotateModelRight: ['Rotate right', '右に回転', '오른쪽으로 회전', '向右旋转'],
   resetModelView: ['Reset view', '視点をリセット', '시점 초기화', '重置视角'],
@@ -160,13 +159,6 @@ const messages = {
     '画像を表示できません。',
     '이미지를 표시할 수 없습니다.',
     '无法显示此图像。',
-  ],
-  modelMissing: ['No STL available', 'STL がありません', '등록된 STL 없음', '暂无 STL'],
-  modelEmpty: [
-    'Open an STL file from your device to preview it.',
-    '端末にある STL ファイルを開いてプレビューできます。',
-    '기기에 있는 STL 파일을 열어 미리 볼 수 있습니다.',
-    '打开设备上的 STL 文件即可预览。',
   ],
   modelControls: [
     'Drag to rotate. Scroll or pinch to zoom.',

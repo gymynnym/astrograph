@@ -24,7 +24,9 @@ pnpm dev
 
 ## 배포
 
-Cloudflare Workers에서 빌드 명령은 `pnpm build`, 배포 명령은 `pnpm exec wrangler deploy`입니다. 빌드가 생성한 Worker가 아이템 HTML을 렌더링하며 브라우저에서 그래프를 활성화합니다. 로컬에서는 빌드 후 `pnpm preview`로 확인합니다. 검색엔진에 제출할 사이트맵 경로는 `/sitemap.xml`입니다.
+`pnpm build`는 번들 카탈로그를 사용해 언어별 아이템 HTML과 사이트맵을 `dist/client`에 생성합니다. Cloudflare Workers Static Assets에서는 `pnpm exec wrangler deploy --config wrangler.jsonc`로 배포합니다. Cloudflare Pages에서는 빌드 명령을 `pnpm build`, 출력 디렉터리를 `dist/client`로 설정합니다. 로컬 미리보기는 `pnpm preview`로 실행합니다.
+
+`/`와 `/?item=steel`는 같은 정적 시작 페이지를 받습니다. 브라우저에서 언어와 쿼리를 적용하며 주소는 그대로 유지합니다. 카탈로그에 아이템을 추가하면 다음 빌드에서 언어별 HTML과 `/sitemap.xml`이 갱신됩니다.
 
 ## 데이터 출처
 

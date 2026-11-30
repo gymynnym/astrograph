@@ -5,7 +5,7 @@ import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { Button } from '@/components/ui/button'
 import type { LayoutDirection } from '@/lib/graph-layout'
 import { AcquisitionDetails } from './acquisition-details'
-import type { Catalog } from './catalog'
+import { bundledCatalog, type Catalog } from './catalog'
 import { ItemSearch } from './item-search'
 import { LanguageMenu } from './language-menu'
 import { getLiveCatalog } from './live-catalog'
@@ -22,24 +22,19 @@ const defaultMethods: ReadonlyMap<string, string> = new Map()
 const portraitViewport = '(orientation: portrait)'
 
 export function Atlas({
-  itemId: targetId,
+  itemId,
   locale,
-  initialCatalog,
   onLocaleChange,
-  showTargetModel,
-  onTargetModelClose,
   onTargetChange,
 }: {
   itemId: string
   locale: Locale
-  initialCatalog: Catalog
   onLocaleChange: (locale: Locale) => void
-  showTargetModel: boolean
-  onTargetModelClose: () => void
   onTargetChange: (id: string) => void
 }) {
   const [liveCatalog, setCatalog] = useState<Catalog>()
-  const catalog = liveCatalog?.byId.has(targetId) ? liveCatalog : initialCatalog
+  const catalog = liveCatalog?.byId.has(itemId) ? liveCatalog : bundledCatalog
+  const targetId = catalog.byId.has(itemId) ? itemId : 'steel'
   const [catalogOffline, setCatalogOffline] = useState(false)
   const [direction, setDirection] = useState<LayoutDirection>('RIGHT')
   const [view, setView] = useState({ targetId, selected: targetId, methods: defaultMethods })
@@ -133,8 +128,6 @@ export function Atlas({
             direction={direction}
             locale={locale}
             targetId={targetId}
-            showTargetModel={showTargetModel}
-            onTargetModelClose={onTargetModelClose}
             title={itemName(catalog, targetId, locale)}
             selected={selectedNode?.id ?? targetId}
             requiredIngredients={inspected?.inputs}

@@ -1,6 +1,7 @@
 import { HeadContent, Link, Scripts, createRootRoute, useRouterState } from '@tanstack/react-router'
 import { useEffect, type ReactNode } from 'react'
 import { Button } from '@/components/ui/button'
+import { usePreferredLocale } from '@/features/astroneer/locale-preference'
 import { isLocale, strings } from '@/features/astroneer/localization'
 import { initializeTheme } from '@/features/astroneer/theme-toggle'
 import { migrateLegacyPreferences } from '@/lib/preferences'
@@ -25,7 +26,8 @@ export const Route = createRootRoute({
 
 function usePageLocale() {
   const segment = useRouterState({ select: (state) => state.location.pathname.split('/')[1] ?? '' })
-  return isLocale(segment) ? segment : 'en'
+  const preferredLocale = usePreferredLocale()
+  return isLocale(segment) ? segment : preferredLocale
 }
 
 function Document({ children }: { children: ReactNode }) {

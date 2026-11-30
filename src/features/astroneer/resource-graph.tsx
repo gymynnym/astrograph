@@ -13,15 +13,7 @@ import {
   useReactFlow,
   useReactFlowStoreApi,
 } from '@xyflow/react'
-import {
-  type ReactNode,
-  type RefObject,
-  useCallback,
-  useEffect,
-  useMemo,
-  useRef,
-  useState,
-} from 'react'
+import { type ReactNode, useCallback, useEffect, useMemo, useState } from 'react'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import type { LayoutDirection } from '@/lib/graph-layout'
@@ -30,7 +22,6 @@ import { type Locale, strings } from './localization'
 import type { Graph } from './plan-graph'
 import { ResourceDetails, ResourceCard } from './resource-card'
 import { ResourceIcon } from './resource-icon'
-import { ResourceModelDialog } from './resource-model-dialog'
 import { useResourceLayout } from './use-resource-layout'
 
 const fitPadding = { top: '72px', right: '44px', bottom: '44px', left: '44px' } as const
@@ -88,33 +79,15 @@ type GraphProps = {
   requiredIngredients?: ReadonlyMap<string, number>
   onSelect: (id: string) => void
   onOpenItem: (id: string) => void
-  showTargetModel: boolean
-  onTargetModelClose: () => void
   sourceMenu: ReactNode
 }
 
 export function ResourceGraph(props: GraphProps) {
   const layout = useResourceLayout(props.graph, props.direction)
-  const targetHeading = useRef<HTMLHeadingElement>(null)
-
   return (
-    <>
-      <ReactFlowProvider key={props.direction}>
-        <Canvas {...props} layout={layout} targetHeading={targetHeading} />
-      </ReactFlowProvider>
-      {props.showTargetModel && (
-        <ResourceModelDialog
-          id={props.targetId}
-          name={props.title}
-          locale={props.locale}
-          open={props.showTargetModel}
-          onOpenChange={(open) => {
-            if (!open) props.onTargetModelClose()
-          }}
-          restoreFocus={() => targetHeading.current?.focus({ preventScroll: true })}
-        />
-      )}
-    </>
+    <ReactFlowProvider key={props.direction}>
+      <Canvas {...props} layout={layout} />
+    </ReactFlowProvider>
   )
 }
 
@@ -130,10 +103,8 @@ function Canvas({
   onOpenItem,
   sourceMenu,
   layout,
-  targetHeading,
 }: GraphProps & {
   layout: ReturnType<typeof useResourceLayout>
-  targetHeading: RefObject<HTMLHeadingElement | null>
 }) {
   const { fitView } = useReactFlow()
   const { viewportStore } = useReactFlowStoreApi()
@@ -222,13 +193,7 @@ function Canvas({
             <Card className="bg-card/50 py-1.5 shadow-none backdrop-blur-xs">
               <CardContent className="flex items-center gap-2 px-3">
                 <ResourceIcon id={targetId} size="sm" />
-                <h1
-                  ref={targetHeading}
-                  tabIndex={-1}
-                  className="text-sm font-semibold wrap-anywhere"
-                >
-                  {title}
-                </h1>
+                <h1 className="text-sm font-semibold wrap-anywhere">{title}</h1>
               </CardContent>
             </Card>
           </Panel>

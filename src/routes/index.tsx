@@ -1,26 +1,40 @@
-import { createFileRoute, redirect } from '@tanstack/react-router'
-import { createIsomorphicFn } from '@tanstack/react-start'
-import { getCookie, getRequestHeader } from '@tanstack/react-start/server'
+import { createFileRoute, useHydrated } from '@tanstack/react-router'
+import { Atlas } from '@/features/astroneer/atlas'
 import { canonicalItemId } from '@/features/astroneer/catalog'
-import { localeCookie, preferredLocale } from '@/features/astroneer/locale-preference'
-import { readPreference } from '@/lib/preferences'
-
-const entryLocale = createIsomorphicFn()
-  .server(() => preferredLocale(getCookie(localeCookie), getRequestHeader('accept-language') ?? ''))
-  .client(() =>
-    preferredLocale(readPreference('language') ?? undefined, navigator.languages.join(',')),
-  )
+import { siteOrigin } from '@/features/astroneer/item-pages'
+import { rememberLocale, usePreferredLocale } from '@/features/astroneer/locale-preference'
 
 export const Route = createFileRoute('/')({
-  beforeLoad: ({ location }) => {
-    const query = new URLSearchParams(location.searchStr)
-    const view = query.get('view')
-    throw redirect({
-      to: '/$locale/items/$itemId',
-      params: { locale: entryLocale(), itemId: canonicalItemId(query.get('item') || 'steel') },
-      search: { view: view === '3d' || view === 'appearance' ? view : undefined },
-      statusCode: 302,
-      headers: { 'Cache-Control': 'private, no-store', Vary: 'Accept-Language, Cookie' },
-    })
-  },
+  validateSearch: (search): { item?: string } => ({
+    item: typeof search.item === 'string' ? search.item : undefined,
+  }),
+  head: () => ({
+    meta: [
+      { title: 'Astrograph | Astroneer resource explorer' },
+      { property: 'og:title', content: 'Astrograph | Astroneer resource explorer' },
+      { property: 'og:url', content: siteOrigin + '/' },
+      { property: 'og:type', content: 'website' },
+      {
+        name: 'description',
+        content: 'Explore Astroneer crafting recipes, materials and resource locations.',
+      },
+    ],
+    links: [{ rel: 'canonical', href: siteOrigin + '/' }],
+  }),
+  component: Home,
 })
+
+function Home() {
+  const { item } = Route.useSearch()
+  const navigate = Route.useNavigate()
+  const hydrated = useHydrated()
+  const locale = usePreferredLocale()
+  return (
+    <Atlas
+      locale={locale}
+      itemId={canonicalItemId((hydrated && item) || 'steel')}
+      onLocaleChange={rememberLocale}
+      onTargetChange={(id) => void navigate({ search: { item: id } })}
+    />
+  )
+}

@@ -27,8 +27,10 @@ export type Catalog = {
   recipesByOutput: ReadonlyMap<string, Recipe[]>
 }
 
+export const itemAliases = new Map([['small-solar-panel', 'small-solar']])
+
 export function canonicalItemId(id: string) {
-  return id === 'small-solar-panel' ? 'small-solar' : id
+  return itemAliases.get(id) ?? id
 }
 
 export function indexCatalog({ items, recipes }: CatalogData): Catalog {
