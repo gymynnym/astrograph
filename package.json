@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && tsc -b",
-    "preview": "wrangler dev --local --config wrangler.jsonc",
+    "preview": "wrangler dev --local --config wrangler.toml",
     "check": "oxlint && oxfmt --check",
     "lint": "oxlint",
     "format": "oxfmt --write"

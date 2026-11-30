@@ -16,6 +16,8 @@ export const Route = createRootRoute({
       { title: 'Astrograph' },
     ],
     links: [
+      { rel: 'icon', href: '/favicon.ico' },
+      { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml', sizes: 'any' },
       { rel: 'stylesheet', href: graphCss },
       { rel: 'stylesheet', href: appCss },
     ],
