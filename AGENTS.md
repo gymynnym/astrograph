@@ -1,5 +1,37 @@
-# 개발 규칙
+# Agent Guidelines
 
-- **코드가 곧 주석이다.** 이름과 제어 흐름만으로 의도가 드러나게 작성한다. 주석은 코드로 표현하기 어려운 제약이나 결정의 이유를 남길 때만 쓴다.
-- **책임을 분리한다.** 각 함수는 한 가지 일을 맡는다. 같은 이유로 바뀌는 코드는 한 파일에 모으고, 독립적으로 바뀌는 코드는 분리한다.
-- **변경한 동작을 검증한다.** 변경의 영향을 받는 경로에서 결과를 확인한다. 버그를 수정할 때는 문제가 발생했던 조건으로 다시 검증한다.
+## Required Reading
+
+Before making any changes, read the following documents to understand the repository conventions, architecture, and affected behavior:
+
+- [README.md](README.md)
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- The relevant feature documents under `docs/features/` for every area you plan to modify
+
+When reading Markdown documentation, prioritize the localized file matching the developer's conversation language (for example, `*.ko-KR.md` when conversing in Korean). If no localized file exists for that language, read the English default (`*.md`) first (English-first).
+
+## Language Policy
+
+- **Source code and comments**: Write all code, identifiers, configuration files, and comments in **English**.
+- **Documentation under `docs/`**: Write default documentation under `docs/` (`*.md`) in **English**, and maintain Korean translations as `*.ko-KR.md` alongside them. Keep English and Korean versions in sync when changing behavior. Top-level localized files (`docs/README.*.md`, `docs/CONTRIBUTING.*.md`) follow their respective locales.
+- **UI localization**: Keep user-facing messages in `src/features/astroneer/localization.ts` and localized item names in `src/features/astroneer/data/names.json`, maintaining parity across `en`, `ja`, `ko`, and `zh-CN`.
+
+## Code Style and Comments
+
+- Make intent self-evident through clear naming and control flow.
+- Keep responsibilities separated: give each function one clear job, co-locate code that changes for the same reason, and split code that changes independently.
+- Avoid comments whenever possible. Reserve comments strictly for constraints or design decisions that cannot be expressed directly in code, and write them concisely in English.
+
+## Documentation and Verification
+
+- Whenever you change the content or meaning of a Markdown document that has localized counterparts (`README.md` / `docs/README.*.md`, `CONTRIBUTING.md` / `docs/CONTRIBUTING.*.md`, or `docs/**/*.md` / `docs/**/*.ko-KR.md`), update **all** localized counterparts together.
+- When changing behavior, update the corresponding feature documents under `docs/features/` in both English (`*.md`) and Korean (`*.ko-KR.md`).
+- Verify changed behavior along affected paths (and reproduce the original failure condition when fixing a bug), then run the repository checks before finishing:
+
+```sh
+pnpm check
+pnpm build
+```
+
+- Use `pnpm format` to apply formatting fixes.
