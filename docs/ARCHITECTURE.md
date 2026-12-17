@@ -11,6 +11,7 @@ Astrograph is a static-first web app for exploring Astroneer item acquisition gr
   - `features/astroneer/`: Catalog loading, acquisition planning, React Flow graph, 3D/image previews, and localization
   - `components/ui/`: Shared shadcn/ui components
   - `lib/`: Shared ELK graph layout and browser preference helpers
+  - `assets/brand/`: Apple Icon Composer source bundle (`astrograph.icon`)
   - `assets/fonts/`: Bundled Sarasa UI font subsets
 - `public/`: Static assets, favicons, `404.html`, `robots.txt`, and the font license
 - `.github/`: Scheduled Steam update workflow and Go checker script

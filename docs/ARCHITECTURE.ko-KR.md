@@ -11,6 +11,7 @@ Astrograph는 React, TypeScript, TanStack Start, React Flow, ELK, Tailwind CSS, 
   - `features/astroneer/`: 카탈로그 조회, 획득 계획 계산, React Flow 그래프, 3D/이미지 미리보기, 현지화
   - `components/ui/`: 공용 shadcn/ui 컴포넌트
   - `lib/`: 공용 ELK 그래프 배치와 브라우저 환경설정 유틸리티
+  - `assets/brand/`: Apple Icon Composer 원본 번들(`astrograph.icon`)
   - `assets/fonts/`: 번들에 포함한 Sarasa UI 글꼴 서브셋
 - `public/`: 정적 자산, 파비콘, `404.html`, `robots.txt`, 글꼴 라이선스
 - `.github/`: 주기적 Steam 업데이트 확인 워크플로와 Go 스크립트
