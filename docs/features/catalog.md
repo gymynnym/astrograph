@@ -19,7 +19,7 @@ On mount, `Atlas` (`src/features/astroneer/atlas.tsx`) requests paginated item a
 - **Locations and direct sources** (`src/features/astroneer/acquisition.ts`): Maps planets, terrain layers, atmospheric PPU values, and non-crafting acquisition methods (gather, find, trade, mission reward, starting equipment, shred debris, limited-time event).
 - **Icons and localized names** (`src/features/astroneer/data/icons.json`, `src/features/astroneer/data/names.json`): Maps item IDs to Astroneer Wiki icon URLs and `ko`/`ja`/`zh-CN` item names.
 
-The bottom-right sources menu (`src/features/astroneer/sources-menu.tsx`) links to CraftGenie attributions, Astroneer Wiki (including the selected item's wiki page when applicable), and React Flow.
+The bottom-right sources menu (`src/features/astroneer/sources-menu.tsx`) links to CraftGenie attributions, Astroneer Wiki (including the selected item's wiki page when applicable), React Flow, and GitHub.
 
 ## Localized Name References
 

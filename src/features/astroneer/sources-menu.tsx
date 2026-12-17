@@ -76,6 +76,11 @@ export function SourcesMenu({
             React Flow
           </a>
         </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <a href="https://github.com/gymynnym/astrograph" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
   )
