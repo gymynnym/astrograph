@@ -16,7 +16,7 @@ On mount, `Atlas` (`src/features/astroneer/atlas.tsx`) requests paginated item a
 `indexCatalog` (`src/features/astroneer/catalog.ts`) merges the CraftGenie dataset with local supplementary files:
 
 - **Wiki items, recipes, and notes** (`src/features/astroneer/data/wiki-catalog.ts`): Adds or annotates gathering, trade, mission, and event recipes from the Astroneer Wiki.
-- **Locations and direct sources** (`src/features/astroneer/acquisition.ts`): Maps planets, terrain layers, atmospheric PPU values, and non-crafting acquisition methods (gather, find, trade, mission reward, starting equipment, shred debris, limited-time event).
+- **Locations and direct sources** (`src/features/astroneer/acquisition.ts`): Maps planets, terrain layers, atmospheric PPU values, and non-crafting acquisition methods (gather, find, trade, mission reward, starting equipment, shred debris, limited-time event, deploy anchor).
 - **Icons and localized names** (`src/features/astroneer/data/icons.json`, `src/features/astroneer/data/names.json`): Maps item IDs to Astroneer Wiki icon URLs and `ko`/`ja`/`zh-CN` item names.
 
 The bottom-right sources menu (`src/features/astroneer/sources-menu.tsx`) links to CraftGenie attributions, Astroneer Wiki (including the selected item's wiki page when applicable), React Flow, and GitHub.

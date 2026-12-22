@@ -16,7 +16,13 @@ export type Recipe = {
   outputs: { item: string; quantity: number }[]
   ingredients: Ingredient[]
   stations: string[]
-  note?: 'breakdownRecipe' | 'cheerRecipe' | 'intermodalMission' | 'decryptedFaultFinder'
+  note?:
+    | 'breakdownRecipe'
+    | 'cheerRecipe'
+    | 'composterSoil'
+    | 'intermodalMission'
+    | 'decryptedFaultFinder'
+    | 'megastructureAnchor'
 }
 
 type CatalogData = { items: Item[]; recipes: Recipe[] }

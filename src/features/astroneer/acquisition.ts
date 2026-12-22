@@ -1,7 +1,7 @@
 import type { Recipe } from './catalog'
 import { type Locale, strings, type Text, translate } from './localization'
 
-export type DirectMethod = 'gather' | 'find' | 'event' | 'reward' | 'start' | 'salvage'
+export type DirectMethod = 'gather' | 'find' | 'event' | 'reward' | 'start' | 'salvage' | 'deploy'
 
 type DirectSource = { method: DirectMethod; details?: Text }
 
@@ -255,6 +255,15 @@ export const directSources: Record<string, DirectSource | undefined> = {
   },
   lithium: { method: 'gather' },
   malachite: { method: 'gather' },
+  'mega-printer-platform': {
+    method: 'deploy',
+    details: [
+      'Deploy a Construction Anchor launched from the Distribution Launcher System (DLS).',
+      '射出型輸送システム（DLS）から発射した建造アンカーを展開します。',
+      '분배 발사 시스템(DLS)에서 발사한 건설 앵커를 전개합니다.',
+      '部署从配送发射系统（DLS）发射的建造锚。',
+    ],
+  },
   'mutant-elegant-spewflower-seed': {
     method: 'gather',
     details: [

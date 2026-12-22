@@ -16,7 +16,7 @@ Astrograph는 CraftGenie API의 실시간 카탈로그에 내장 스냅샷과 As
 `indexCatalog`(`src/features/astroneer/catalog.ts`)가 CraftGenie 데이터에 로컬 보강 파일을 병합한다.
 
 - **위키 아이템, 레시피, 주석**(`src/features/astroneer/data/wiki-catalog.ts`): Astroneer Wiki 기준의 채집, 거래, 임무, 이벤트 레시피와 안내를 보강한다.
-- **획득 위치와 직접 획득 방식**(`src/features/astroneer/acquisition.ts`): 행성, 지형, 대기 자원 PPU 농도와 비제작 획득 방식(채집, 발견, 거래, 임무 보상, 시작 장비, 잔해 파쇄, 기간 한정 이벤트)을 정의한다.
+- **획득 위치와 직접 획득 방식**(`src/features/astroneer/acquisition.ts`): 행성, 지형, 대기 자원 PPU 농도와 비제작 획득 방식(채집, 발견, 거래, 임무 보상, 시작 장비, 잔해 파쇄, 기간 한정 이벤트, 앵커 전개)을 정의한다.
 - **아이콘과 현지화 이름**(`src/features/astroneer/data/icons.json`, `src/features/astroneer/data/names.json`): 아이템 ID별 Astroneer Wiki 아이콘 URL과 `ko`/`ja`/`zh-CN` 이름을 매핑한다.
 
 우측 하단 출처 메뉴(`src/features/astroneer/sources-menu.tsx`)에서는 CraftGenie 출처 표기, Astroneer Wiki(해당 항목이 있으면 개별 위키 문서 포함), React Flow, GitHub 링크를 제공한다.

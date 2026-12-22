@@ -30,6 +30,7 @@ export function itemKeywords(item: Item) {
 const searchAliases: Record<string, string[]> = {
   'atmospheric-condenser': ['대기 응축기', '大气冷凝器'],
   'chemistry-lab': ['과학실험실', '화학 실험실', '化学実験室', '科学実験装置'],
+  composter: ['컴포스터', '퇴비 제조기', '퇴비화기', '堆肥器'],
   compound: ['혼합물', '컴파운드', '복합물'],
   hydrazine: ['하이드라진', '肼'],
   'large-stacked-platform': [
@@ -49,6 +50,8 @@ const searchAliases: Record<string, string[]> = {
     '中型2段プラットフォーム',
     '中型段積みプラットフォーム',
   ],
+  'mega-printer-platform': ['메가-프린터 플랫폼', 'メガ・プリンタープラットフォーム'],
+  'mega-x-platform': ['메가X 플랫폼', '메가 X 플랫폼', 'メガ・Xプラットフォーム', '巨型X平台'],
   'nanocarbon-alloy': ['나노탄소 합금', '나노 카본 합금', '나노카본 합금'],
   organic: ['有機物'],
   'portable-smelting-furnace': ['휴대용 제련로', '휴대용 용광로'],
@@ -56,9 +59,11 @@ const searchAliases: Record<string, string[]> = {
   'small-solar': ['Small Solar Panel', ...(localizedNames['small-solar-panel'] ?? [])],
   'smelting-furnace': ['제련로', '용광로', '용해로', '溶解炉', '熔炉'],
   soil: ['토양', '土壌'],
+  'space-port': ['스페이스 포트', '우주항', '航天港'],
   steel: ['철강', '鋼', 'スチール', '钢'],
   trailer: ['トレーラー'],
   'tungsten-carbide': ['텅스텐 탄화물', '碳化钨'],
+  'vehicle-port': ['비히클 포트', '메가 차고', '차량 거치대', 'ビークルポート', '载具港'],
   vtol: ['垂直起降飞行器'],
   'walkway-bundle': ['Walkway', 'Walkways'],
 }
@@ -123,6 +128,12 @@ const messages = {
     'Project C.H.E.E.R. 배송 이벤트 기간에 제작할 수 있습니다.',
     '在 Project C.H.E.E.R. 运送活动期间可制作。',
   ],
+  composterSoil: [
+    'Seeds and Mega Seeds yield more soil, and Ammonium doubles output for 10 items.',
+    '種やメガ種子のほうが土砂の生成量が多く、アンモニウムを使うと10回分が2倍になります。',
+    '씨앗과 메가 씨앗은 더 많은 흙을 생성하며, 암모늄을 투입하면 10회 동안 생성량이 2배가 됩니다.',
+    '使用种子和巨型种子可产出更多土壤，投入铵可使接下来 10 次产量翻倍。',
+  ],
   intermodalMission: [
     'The Intermodal Terminal missions unlock this schematic.',
     'インターモーダルターミナルのミッションで設計図を解放します。',
@@ -134,6 +145,12 @@ const messages = {
     'クロノスのミッションを完了し、復号したフォルトファインダーを交換します。',
     '크로노스 임무를 완료한 뒤 해독된 결함 탐지기로 거래합니다.',
     '完成克罗诺斯的任务后，使用已解密的故障探测器交易。',
+  ],
+  megastructureAnchor: [
+    'Launch its Construction Anchor from the Distribution Launcher System (DLS).',
+    '射出型輸送システム（DLS）から建造アンカーを発射して展開します。',
+    '분배 발사 시스템(DLS)에서 건설 앵커를 발사해 전개합니다.',
+    '需通过配送发射系统（DLS）发射对应的建造锚来部署打印。',
   ],
   locations: ['Locations', '入手場所', '획득 위치', '获取地点'],
   modelView: ['3D view', '3D 表示', '3D 보기', '3D 预览'],
@@ -192,6 +209,7 @@ const messages = {
   reward: ['Mission reward', 'ミッション報酬', '임무 보상', '任务奖励'],
   start: ['Starting equipment', '初期装備', '시작 장비', '初始装备'],
   salvage: ['Shred debris', 'デブリを処理', '잔해 파쇄', '粉碎废弃物'],
+  deploy: ['Deploy anchor', 'アンカー展開', '앵커 전개', '部署建造锚'],
   unavailable: [
     'Acquisition info unavailable',
     '入手方法の情報なし',
